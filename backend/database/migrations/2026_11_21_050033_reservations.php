@@ -25,6 +25,9 @@ return new class extends Migration
             $table->enum('status', ['No Pagado', 'Pagado', 'Cancelado'])->default('No Pagado');
             $table->unsignedBigInteger('id_therapist');
             $table->foreign('id_therapist')->references('id')->on('users');
+            $table->unsignedBigInteger('cancelled_by')->nullable();
+            $table->foreign('cancelled_by')->references('id')->on('users');
+            $table->timestamp('cancelled_at')->nullable();
             $table->unique(['id_therapist', 'date']);
             $table->timestamps();
         });

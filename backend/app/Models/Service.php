@@ -22,6 +22,13 @@ class Service extends Model
 
     public static function getServices()
     {
-        return Service::all();
+        return Service::where('status', 'Activo')->get();
+    }
+
+    protected function casts(): array
+    {
+        return [
+            'price' => 'decimal:2',
+        ];
     }
 }

@@ -16,7 +16,9 @@ class Reservation extends Model
         'discount_percent',
         'discount_amount',
         'total_price',
-        'status'
+        'status',
+        'cancelled_by',
+        'cancelled_at',
     ];
 
     public function user()
@@ -34,10 +36,16 @@ class Reservation extends Model
         return $this->belongsTo(Service::class, 'id_services');
     }
 
+    public function cancelledBy()
+    {
+        return $this->belongsTo(User::class, 'cancelled_by');
+    }
+
     protected function casts(): array
     {
         return [
             'date' => 'datetime',
+            'cancelled_at' => 'datetime',
             'subtotal' => 'decimal:2',
             'discount_percent' => 'decimal:2',
             'discount_amount' => 'decimal:2',

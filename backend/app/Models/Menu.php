@@ -10,15 +10,16 @@ class Menu extends Model
     protected $fillable = [
         'name',
         'price',
-        'image'
+        'image',
+        'active'
     ];
 
     public static function getMenu()
     {
-        return Menu::all();
+        return Menu::where('active', true)->get();
     }
 
-    public function menus()
+    public function orders()
     {
         return $this->hasMany(Order::class, 'id_menu');
     }

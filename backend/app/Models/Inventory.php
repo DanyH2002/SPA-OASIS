@@ -22,11 +22,6 @@ class Inventory extends Model
         return self::where('type', $type)->get();
     }
 
-    public static function getInventory()
-    {
-        return Inventory::all();
-    }
-
     protected function casts(): array
     {
         return [
