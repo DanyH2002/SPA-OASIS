@@ -26,17 +26,19 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::put('/profile/{id}', [UsersController::class, 'updateProfile']);
 
     //! Menu y Servicios
-    //! Barra, Clientes y Miembros
     Route::get('/menu', [MenuController::class, 'getMenu']);
     Route::get('/services', [ServicesController::class, 'getService']);
-    Route::post('/orders', [OrdersController::class, 'storeClient']);
-    Route::get('/orders', [OrdersController::class, 'indexClient']);
-    Route::put('/orders/{id}/cancel', [OrdersController::class, 'cancelClient']);
 
     Route::middleware('role:Cliente|Miembro')->group(function () {
+        // Reservaciones propias
         Route::post('/reservations', [ReservationsController::class, 'storeClient']);
         Route::get('/reservations', [ReservationsController::class, 'indexClient']);
         Route::put('/reservations/{id}/cancel', [ReservationsController::class, 'cancelClient']);
+
+        // Ordenes propias
+        Route::post('/orders', [OrdersController::class, 'storeClient']);
+        Route::get('/orders', [OrdersController::class, 'indexClient']);
+        Route::put('/orders/{id}/cancel', [OrdersController::class, 'cancelClient']);
     });
 
     //TODO: Rutas de Barra
@@ -101,7 +103,7 @@ Route::middleware('auth:sanctum')->group(function () {
             Route::put('/inventory/cafe/{id}/restore', [InventoryController::class, 'restoreInventoryCafe']);
 
             //  Ver Reservaciones
-            Route::get('/admin/reservations', [ReservationsController::class, 'indexAdmin']);
+            Route::get('/reservations', [ReservationsController::class, 'indexAdmin']);
 
             // Dasboard
             Route::get('/clients-by-month', [AdministratorController::class, 'getClientsByMonth']);
