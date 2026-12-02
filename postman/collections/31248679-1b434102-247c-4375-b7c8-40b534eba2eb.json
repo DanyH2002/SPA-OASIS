@@ -9,7 +9,7 @@
 		{
 			"listen": "prerequest",
 			"script": {
-				"id": "357f6f5c-af55-42d2-9124-ee1c680c6c57",
+				"id": "b4d6d267-3fd4-4df4-9991-1eaa6499233b",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -21,7 +21,7 @@
 		{
 			"listen": "test",
 			"script": {
-				"id": "114986e2-ee23-4d18-93e6-7e13068b056b",
+				"id": "b7b69ebb-b96b-4342-bf0b-a0044142cd25",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -34,6 +34,10 @@
 	"variable": [
 		{
 			"key": "base_url",
+			"value": ""
+		},
+		{
+			"key": "token",
 			"value": "",
 			"type": "default"
 		}
