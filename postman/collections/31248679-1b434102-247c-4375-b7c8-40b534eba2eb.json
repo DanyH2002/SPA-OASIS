@@ -1044,6 +1044,52 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Inventario SPA",
+					"id": "31248679-0f7b2413-4eb7-4de0-9077-9086d0dcd27c",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Inventario Cafe",
+					"id": "31248679-76dc16d3-5a3e-4eca-ae01-a46a805000d1",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/cafe",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"cafe"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
