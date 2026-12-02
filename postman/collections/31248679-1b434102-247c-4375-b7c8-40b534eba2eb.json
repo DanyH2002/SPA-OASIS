@@ -344,7 +344,7 @@
 					"response": []
 				},
 				{
-					"name": "Cancelar Orden Copy",
+					"name": "Cancelar Orden",
 					"id": "31248679-2883b093-0769-4b9c-805b-ea470b43d233",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -551,6 +551,11 @@
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
 		},
 		{
+			"name": "BARRA",
+			"item": [],
+			"id": "31248679-5f6aa675-3266-4762-9301-87077f53ca06"
+		},
+		{
 			"name": "Registro",
 			"id": "31248679-d0aa211a-110f-4e3b-8f55-0f951db5629f",
 			"protocolProfileBehavior": {
@@ -577,6 +582,18 @@
 						"register"
 					]
 				}
+			},
+			"response": []
+		},
+		{
+			"name": "T",
+			"id": "31248679-d02e0bfd-5384-4eda-84bc-5215479401f5",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
 			},
 			"response": []
 		}
