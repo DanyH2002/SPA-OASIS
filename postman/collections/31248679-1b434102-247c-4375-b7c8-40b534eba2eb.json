@@ -639,6 +639,27 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Servicios",
+					"id": "31248679-d2527a2b-bed8-4f08-b596-16b9dcaac2dd",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"services"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
