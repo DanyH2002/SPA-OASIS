@@ -1227,6 +1227,42 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Archivo de Mantenimiento",
+					"id": "31248679-2e211903-72b3-41b6-990b-bde97d997857",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/maintenance/{{maintenance_id}}/view",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"maintenance",
+								"{{maintenance_id}}",
+								"view"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-69833fc7-361b-4501-b7a8-450fb3a0a1e8",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
