@@ -4,7 +4,44 @@
 		"name": "OASIS",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
 	},
-	"item": [],
+	"item": [
+		{
+			"name": "Register",
+			"id": "31248679-2b669cc5-ad7c-4189-ac07-495f34a5fa3f",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Login Cliente",
+			"id": "31248679-b639c2f9-5ff5-4225-aa40-d4f4c811c20d",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Login Miembro",
+			"id": "31248679-3246c233-08af-49b9-b043-3c0c40ad0328",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
 	"event": [
 		{
 			"listen": "prerequest",
