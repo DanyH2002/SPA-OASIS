@@ -1090,6 +1090,18 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-82658544-fefc-47e9-a0b7-f42ea00bdf3f",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
