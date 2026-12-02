@@ -138,9 +138,39 @@
 			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
 		},
 		{
-			"name": "New Folder",
+			"name": "ADMINISTRADOR",
 			"item": [],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
+		},
+		{
+			"name": "Registro",
+			"id": "31248679-d0aa211a-110f-4e3b-8f55-0f951db5629f",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/register",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
 		}
 	],
 	"event": [
