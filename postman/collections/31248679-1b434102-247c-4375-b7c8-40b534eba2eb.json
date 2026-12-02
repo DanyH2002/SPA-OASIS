@@ -141,14 +141,23 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Ver Ordenes",
 					"id": "31248679-7ab9bb83-c59a-450e-8732-df27d1733f41",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
 						"method": "GET",
-						"header": []
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders"
+							]
+						}
 					},
 					"response": []
 				}
@@ -278,6 +287,27 @@
 								}
 							}
 						},
+						"url": {
+							"raw": "{{base_url}}/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Ordenes",
+					"id": "31248679-9b9070c8-cdae-404a-9689-79f9e092e75d",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
 						"url": {
 							"raw": "{{base_url}}/orders",
 							"host": [
@@ -473,27 +503,6 @@
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
-		},
-		{
-			"name": "Crear Orden",
-			"id": "31248679-e2074462-07fa-4122-84d4-759939e622d8",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"url": {
-					"raw": "{{base_url}}/orders",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"orders"
-					]
-				}
-			},
-			"response": []
 		},
 		{
 			"name": "Registro",
