@@ -1052,8 +1052,28 @@
 						"disableBodyPruning": true
 					},
 					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "",
+									"type": "string"
+								}
+							]
+						},
 						"method": "GET",
-						"header": []
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"services"
+							]
+						}
 					},
 					"response": []
 				},
@@ -1119,8 +1139,28 @@
 						"disableBodyPruning": true
 					},
 					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "8|2sNTloRFdVcUSZZkcsvIBv28mDPCZtItdV2C1Sez1501ce22",
+									"type": "string"
+								}
+							]
+						},
 						"method": "GET",
-						"header": []
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/menu",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"menu"
+							]
+						}
 					},
 					"response": []
 				},
