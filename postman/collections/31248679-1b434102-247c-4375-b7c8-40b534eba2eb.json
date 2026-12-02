@@ -1180,8 +1180,51 @@
 						"disableBodyPruning": true
 					},
 					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "",
+									"type": "file",
+									"uuid": "ce33b6b7-b2b5-4345-a5d8-1a634b28edef",
+									"value": null
+								}
+							]
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/maintenance",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"maintenance"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Mantenimiento",
+					"id": "31248679-1a2db770-280e-4d52-afe6-077a86d1d083",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
 						"method": "GET",
-						"header": []
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/maintenance",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"maintenance"
+							]
+						}
 					},
 					"response": []
 				}
