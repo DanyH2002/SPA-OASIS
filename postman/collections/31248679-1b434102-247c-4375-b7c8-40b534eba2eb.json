@@ -1014,7 +1014,7 @@
 					"response": []
 				},
 				{
-					"name": "Crear Item SPA Copy",
+					"name": "Crear Item CAFE",
 					"id": "31248679-0857ac49-56d6-454c-9e7c-472248d21970",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -1024,7 +1024,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"name\": \"Aceite de masaje\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
+							"raw": "{\n    \"name\": \"Aceite de oliva\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -1032,14 +1032,14 @@
 							}
 						},
 						"url": {
-							"raw": "{{base_url}}/admin/inventory/spa",
+							"raw": "{{base_url}}/admin/inventory/cafe",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
 								"inventory",
-								"spa"
+								"cafe"
 							]
 						}
 					},
