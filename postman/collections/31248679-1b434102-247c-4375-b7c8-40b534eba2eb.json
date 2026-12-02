@@ -567,8 +567,29 @@
 					"response": []
 				},
 				{
-					"name": "LogOut Copy",
+					"name": "LogOut",
 					"id": "31248679-0f64a148-3a17-46fe-aade-5f31de57088b",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/logout",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogOut Copy",
+					"id": "31248679-4e1a3bc3-98b2-4f93-903a-28e00e7828be",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
@@ -725,6 +746,37 @@
 								"orders",
 								"{{order_id}}",
 								"status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Perfil",
+					"id": "31248679-2b737320-c562-43a0-8adf-2e2eb23c4e93",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"name\": \"Juan Carlos\", \"phone\": \"5559999999\" }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/profile/{{client_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"profile",
+								"{{client_id}}"
 							]
 						}
 					},
