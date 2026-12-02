@@ -923,7 +923,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"name\": \"Debora\",\n    \"last_name\": \"Crisanto\",\n    \"second_last_name\": \"Luna\",\n    \"email\": \"crisantodebora9@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4151113537\",\n    \"birth_date\": \"1988-03-10\",\n    \"gender\": \"Femenino\",\n    \"is_bar\": false\n}",
+							"raw": "{\n    \"name\": \"Raquel\",\n    \"last_name\": \"\",\n    \"second_last_name\": \"Crisanto\",\n    \"email\": \"crisantoraquel60@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4151113537\",\n    \"birth_date\": \"1988-03-10\",\n    \"gender\": \"Femenino\",\n    \"is_bar\": false\n}",
 							"options": {
 								"raw": {
 									"language": "json"
