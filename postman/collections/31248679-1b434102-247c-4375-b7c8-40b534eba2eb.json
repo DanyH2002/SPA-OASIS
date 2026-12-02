@@ -1094,7 +1094,7 @@
 								}
 							]
 						},
-						"method": "POST",
+						"method": "PUT",
 						"header": [],
 						"body": {
 							"mode": "formdata",
@@ -1109,7 +1109,8 @@
 									"key": "description",
 									"value": "Prueba de agregar servicio 2",
 									"type": "text",
-									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21"
+									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
+									"disabled": true
 								},
 								{
 									"key": "price",
@@ -1121,7 +1122,134 @@
 									"key": "image",
 									"type": "file",
 									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
-									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab"
+									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"services"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Servicio Copy",
+					"id": "31248679-358d7a27-19db-40e2-ac2f-4535f419884f",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "8|2sNTloRFdVcUSZZkcsvIBv28mDPCZtItdV2C1Sez1501ce22",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Prueba 2",
+									"type": "text",
+									"uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4"
+								},
+								{
+									"key": "description",
+									"value": "Prueba de agregar servicio 2",
+									"type": "text",
+									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
+									"disabled": true
+								},
+								{
+									"key": "price",
+									"value": "200",
+									"type": "text",
+									"uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
+									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"services"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Servicio Copy 2",
+					"id": "31248679-d86eba71-d854-4aac-8e4f-42d1503ae561",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "8|2sNTloRFdVcUSZZkcsvIBv28mDPCZtItdV2C1Sez1501ce22",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Prueba 2",
+									"type": "text",
+									"uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4"
+								},
+								{
+									"key": "description",
+									"value": "Prueba de agregar servicio 2",
+									"type": "text",
+									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
+									"disabled": true
+								},
+								{
+									"key": "price",
+									"value": "200",
+									"type": "text",
+									"uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
+									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
+									"disabled": true
 								}
 							]
 						},
