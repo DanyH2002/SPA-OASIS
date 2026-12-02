@@ -1508,6 +1508,39 @@
 					"response": []
 				},
 				{
+					"name": "Actualizar Inventario SPA Copy",
+					"id": "31248679-75e5a194-081c-42f0-9fb9-b3ab7e54facd",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"quantity\": 25 }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
 					"name": "Eliminar Item SPA",
 					"id": "31248679-f2370ab1-6fab-4525-98e1-48d8ab68a58c",
 					"protocolProfileBehavior": {
