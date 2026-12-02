@@ -1160,37 +1160,6 @@
 						},
 						"method": "DELETE",
 						"header": [],
-						"body": {
-							"mode": "formdata",
-							"formdata": [
-								{
-									"key": "name",
-									"value": "Prueba 2",
-									"type": "text",
-									"uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4"
-								},
-								{
-									"key": "description",
-									"value": "Prueba de agregar servicio 2",
-									"type": "text",
-									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
-									"disabled": true
-								},
-								{
-									"key": "price",
-									"value": "200",
-									"type": "text",
-									"uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f"
-								},
-								{
-									"key": "image",
-									"type": "file",
-									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
-									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
-									"disabled": true
-								}
-							]
-						},
 						"url": {
 							"raw": "{{base_url}}/admin/services/1",
 							"host": [
@@ -1224,37 +1193,6 @@
 						},
 						"method": "PUT",
 						"header": [],
-						"body": {
-							"mode": "formdata",
-							"formdata": [
-								{
-									"key": "name",
-									"value": "Prueba 2",
-									"type": "text",
-									"uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4"
-								},
-								{
-									"key": "description",
-									"value": "Prueba de agregar servicio 2",
-									"type": "text",
-									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
-									"disabled": true
-								},
-								{
-									"key": "price",
-									"value": "200",
-									"type": "text",
-									"uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f"
-								},
-								{
-									"key": "image",
-									"type": "file",
-									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
-									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
-									"disabled": true
-								}
-							]
-						},
 						"url": {
 							"raw": "{{base_url}}/admin/services/1/restores",
 							"host": [
