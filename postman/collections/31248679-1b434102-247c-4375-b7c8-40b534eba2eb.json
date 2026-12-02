@@ -982,14 +982,66 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Crear Item SPA",
 					"id": "31248679-d1fa4eba-c2b7-45c3-83d7-5c3b66e0864c",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
-						"method": "GET",
-						"header": []
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Aceite de masaje\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Crear Item SPA Copy",
+					"id": "31248679-0857ac49-56d6-454c-9e7c-472248d21970",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Aceite de masaje\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa"
+							]
+						}
 					},
 					"response": []
 				}
