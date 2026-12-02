@@ -492,7 +492,7 @@
 					"response": []
 				},
 				{
-					"name": "Cancelar Reserva Copy",
+					"name": "Cancelar Reserva",
 					"id": "31248679-8cc19d93-be5f-486c-b831-810c5aeb7291",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -978,6 +978,18 @@
 								"menu"
 							]
 						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-d1fa4eba-c2b7-45c3-83d7-5c3b66e0864c",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
 					},
 					"response": []
 				}
