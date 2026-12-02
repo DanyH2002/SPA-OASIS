@@ -1125,8 +1125,32 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Eliminar Item SPA",
 					"id": "31248679-f2370ab1-6fab-4525-98e1-48d8ab68a58c",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-442d1c00-e656-45a8-91e5-ce7b16d881c7",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
