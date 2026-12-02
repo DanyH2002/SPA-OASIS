@@ -723,14 +723,34 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Liberar Reserva",
 					"id": "31248679-75070d49-8b35-4ff8-9d3c-f937bd57bdd1",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
-						"method": "GET",
-						"header": []
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/therapist/reservations/{{reservation_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"therapist",
+								"reservations",
+								"{{reservation_id}}"
+							]
+						}
 					},
 					"response": []
 				}
