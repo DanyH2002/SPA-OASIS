@@ -554,7 +554,7 @@
 			"name": "BARRA",
 			"item": [
 				{
-					"name": "Login Cliente Copy",
+					"name": "Login Barra",
 					"id": "31248679-dde512b5-2e5a-43cc-b7e8-b3b0e343b507",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -582,6 +582,27 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Menu",
+					"id": "31248679-73eca85d-e5d6-4701-b11e-26aa8b0a08a2",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/menu",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"menu"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-5f6aa675-3266-4762-9301-87077f53ca06"
@@ -590,7 +611,7 @@
 			"name": "TERAPEUTA",
 			"item": [
 				{
-					"name": "Login Cliente Copy",
+					"name": "Login Terapeuta",
 					"id": "31248679-fa11e279-dca2-4c23-a2e3-67e1e5778761",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
