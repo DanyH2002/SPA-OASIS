@@ -183,6 +183,18 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Crear Reserva",
+					"id": "31248679-b36890de-5fa4-4cef-96fb-592d41507f32",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
