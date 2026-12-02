@@ -949,7 +949,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
+					"raw": "{\n    \"name\": \"Raquel\",\n    \"last_name\": \"Crisanto\",\n    \"second_last_name\": \"Luna\",\n    \"email\": \"raquellluna023@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4151268381\",\n    \"birth_date\": \"2006-05-22\",\n    \"gender\": \"Femenino\",\n    \"is_member\": true\n}",
 					"options": {
 						"raw": {
 							"language": "json"
