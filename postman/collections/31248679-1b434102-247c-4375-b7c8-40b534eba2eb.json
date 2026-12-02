@@ -996,7 +996,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "{{token}}",
+									"value": "8|2sNTloRFdVcUSZZkcsvIBv28mDPCZtItdV2C1Sez1501ce22",
 									"type": "string"
 								}
 							]
@@ -1004,13 +1004,33 @@
 						"method": "POST",
 						"header": [],
 						"body": {
-							"mode": "raw",
-							"raw": "",
-							"options": {
-								"raw": {
-									"language": "json"
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Prueba 2",
+									"type": "text",
+									"uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4"
+								},
+								{
+									"key": "description",
+									"value": "Prueba de agregar servicio 2",
+									"type": "text",
+									"uuid": "cb97095f-309d-4321-90d6-2989e9129d21"
+								},
+								{
+									"key": "price",
+									"value": "200",
+									"type": "text",
+									"uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd",
+									"src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab"
 								}
-							}
+							]
 						},
 						"url": {
 							"raw": "{{base_url}}/admin/services",
@@ -1077,6 +1097,18 @@
 								"menu"
 							]
 						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Menu",
+					"id": "31248679-3e1ca2c7-35ed-4a05-8c15-67ba268ba708",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
 					},
 					"response": []
 				},
@@ -1526,6 +1558,18 @@
 								"reservations"
 							]
 						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Servicios",
+					"id": "31248679-995fe29f-189c-47d0-9b0a-23d41d365e89",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
 					},
 					"response": []
 				}
