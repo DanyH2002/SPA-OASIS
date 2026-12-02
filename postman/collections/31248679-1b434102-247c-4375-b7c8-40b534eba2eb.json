@@ -860,6 +860,23 @@
 			"item": [
 				{
 					"name": "Login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"id": "2533094d-a8ba-4db2-a099-a08f0da6b562",
+								"exec": [
+									"const res = pm.response.json();",
+									"if (res.token) {",
+									"    pm.environment.set(\"token\", res.token);",
+									"}"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
 					"id": "31248679-5d4a7204-8961-4d67-b587-0f5c99c81b07",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
