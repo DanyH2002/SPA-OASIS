@@ -1165,6 +1165,18 @@
 					"response": []
 				},
 				{
+					"name": "Actualizar Menu",
+					"id": "31248679-f65429fe-dad2-434b-9a64-e1bc4669bb0d",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
 					"name": "Crear Item SPA",
 					"id": "31248679-d1fa4eba-c2b7-45c3-83d7-5c3b66e0864c",
 					"protocolProfileBehavior": {
@@ -1610,18 +1622,6 @@
 								"reservations"
 							]
 						}
-					},
-					"response": []
-				},
-				{
-					"name": "New Request",
-					"id": "31248679-f65429fe-dad2-434b-9a64-e1bc4669bb0d",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "GET",
-						"header": []
 					},
 					"response": []
 				}
