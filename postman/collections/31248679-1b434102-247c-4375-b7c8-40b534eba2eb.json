@@ -1046,6 +1046,18 @@
 					"response": []
 				},
 				{
+					"name": "Ver Servicios",
+					"id": "31248679-995fe29f-189c-47d0-9b0a-23d41d365e89",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
 					"name": "Crear Menu",
 					"id": "31248679-acb6d14e-d937-40c3-84aa-200e5c778bfd",
 					"protocolProfileBehavior": {
@@ -1558,18 +1570,6 @@
 								"reservations"
 							]
 						}
-					},
-					"response": []
-				},
-				{
-					"name": "Ver Servicios",
-					"id": "31248679-995fe29f-189c-47d0-9b0a-23d41d365e89",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "GET",
-						"header": []
 					},
 					"response": []
 				}
