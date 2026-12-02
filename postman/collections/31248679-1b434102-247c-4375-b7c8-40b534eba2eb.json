@@ -257,6 +257,27 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "LogOut",
+					"id": "31248679-13ab2d2e-9ab6-4504-a3ac-620c61bbe3fc",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/logout",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"logout"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
@@ -509,6 +530,28 @@
 								"reservations",
 								"{{reservation_id}}",
 								"cancel"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Perfil",
+					"id": "31248679-b675fd92-2865-4d6a-893d-595f4a1312b2",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/profile/{{client_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"profile",
+								"{{client_id}}"
 							]
 						}
 					},
