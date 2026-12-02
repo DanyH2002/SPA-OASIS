@@ -1343,8 +1343,52 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Ver Top Menu",
 					"id": "31248679-0a5ae2ee-40ba-46d3-9f2c-2db093e58f27",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/top-menu",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"top-menu"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Total Inventario",
+					"id": "31248679-8b8c15c3-712c-4918-a061-e9106b97bd46",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory-totals",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory-totals"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-50a62a67-26e1-45aa-a384-0f0d84557234",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
