@@ -213,6 +213,27 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Reservas",
+					"id": "31248679-1d38fa34-f764-4a3b-a013-eacec90d5e81",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/reservations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"reservations"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
@@ -414,6 +435,27 @@
 								}
 							}
 						},
+						"url": {
+							"raw": "{{base_url}}/reservations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"reservations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Reservas",
+					"id": "31248679-c0519235-4031-488c-a56a-dfc957d2acf1",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
 						"url": {
 							"raw": "{{base_url}}/reservations",
 							"host": [
