@@ -1092,8 +1092,41 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Actualizar Inventario SPA",
 					"id": "31248679-82658544-fefc-47e9-a0b7-f42ea00bdf3f",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"quantity\": 25 }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-f2370ab1-6fab-4525-98e1-48d8ab68a58c",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
