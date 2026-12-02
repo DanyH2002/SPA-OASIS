@@ -160,6 +160,29 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Cancelar Orden",
+					"id": "31248679-5085d656-7a07-4212-8ddf-ed385fd471d5",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/orders/{{order_id}}/cancel",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders",
+								"{{order_id}}",
+								"cancel"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
@@ -315,6 +338,29 @@
 							],
 							"path": [
 								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Cancelar Orden Copy",
+					"id": "31248679-2883b093-0769-4b9c-805b-ea470b43d233",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/orders/{{order_id}}/cancel",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders",
+								"{{order_id}}",
+								"cancel"
 							]
 						}
 					},
