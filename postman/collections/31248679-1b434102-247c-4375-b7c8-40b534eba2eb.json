@@ -721,6 +721,18 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-75070d49-8b35-4ff8-9d3c-f937bd57bdd1",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
