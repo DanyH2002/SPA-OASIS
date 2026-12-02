@@ -552,8 +552,75 @@
 		},
 		{
 			"name": "BARRA",
-			"item": [],
+			"item": [
+				{
+					"name": "Login Cliente Copy",
+					"id": "31248679-dde512b5-2e5a-43cc-b7e8-b3b0e343b507",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			],
 			"id": "31248679-5f6aa675-3266-4762-9301-87077f53ca06"
+		},
+		{
+			"name": "TERAPEUTA",
+			"item": [
+				{
+					"name": "Login Cliente Copy",
+					"id": "31248679-fa11e279-dca2-4c23-a2e3-67e1e5778761",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
 		},
 		{
 			"name": "Registro",
@@ -582,18 +649,6 @@
 						"register"
 					]
 				}
-			},
-			"response": []
-		},
-		{
-			"name": "T",
-			"id": "31248679-d02e0bfd-5384-4eda-84bc-5215479401f5",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "GET",
-				"header": []
 			},
 			"response": []
 		}
