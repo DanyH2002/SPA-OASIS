@@ -6,6 +6,16 @@
 	},
 	"item": [
 		{
+			"name": "CLIENTES",
+			"item": [],
+			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
+		},
+		{
+			"name": "New Folder",
+			"item": [],
+			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
+		},
+		{
 			"name": "Register Customer",
 			"id": "31248679-2b669cc5-ad7c-4189-ac07-495f34a5fa3f",
 			"protocolProfileBehavior": {
