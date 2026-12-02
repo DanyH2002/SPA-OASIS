@@ -1299,8 +1299,52 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Ver Consumidores",
 					"id": "31248679-214056e9-4caa-4fd6-9d3b-4b1a35165ed6",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{base_url}}/admin/clients-by-month\n",
+							"host": [
+								"{base_url}}"
+							],
+							"path": [
+								"admin",
+								"clients-by-month\n"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Top Servicios",
+					"id": "31248679-fa41e6de-3ee4-457b-a08e-06f15235bebc",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/top-services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"top-services"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-0a5ae2ee-40ba-46d3-9f2c-2db093e58f27",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
