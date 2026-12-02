@@ -1057,7 +1057,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "",
+									"value": "9|rc4YAKiXLNUTmjltbiMJ4vjwbKTqIMKoBtfeTBUvf3f1cfae",
 									"type": "string"
 								}
 							]
@@ -1144,7 +1144,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "",
+									"value": "9|rc4YAKiXLNUTmjltbiMJ4vjwbKTqIMKoBtfeTBUvf3f1cfae",
 									"type": "string"
 								}
 							]
