@@ -667,6 +667,40 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Ver Reservas Asignadas",
+					"id": "31248679-9cf56695-f2d1-43c6-86c7-0d34d1b145f5",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/therapist/reservations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"therapist",
+								"reservations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-5d08f93c-2ce1-4f2f-8528-5268967ddeac",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
