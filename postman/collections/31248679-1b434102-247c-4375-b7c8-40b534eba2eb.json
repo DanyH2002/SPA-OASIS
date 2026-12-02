@@ -1645,7 +1645,7 @@
 					"response": []
 				},
 				{
-					"name": "Eliminar Item SPA Copy",
+					"name": "Eliminar Item Cafe",
 					"id": "31248679-dc33870e-a167-4e77-848b-435ba072cf51",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -1654,14 +1654,14 @@
 						"method": "DELETE",
 						"header": [],
 						"url": {
-							"raw": "{{base_url}}/admin/inventory/spa/{id}",
+							"raw": "{{base_url}}/admin/inventory/cafe/{id}",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
 								"inventory",
-								"spa",
+								"cafe",
 								"{id}"
 							]
 						}
@@ -1669,7 +1669,7 @@
 					"response": []
 				},
 				{
-					"name": "Reactivar Item SPA Copy",
+					"name": "Reactivar Item Cafe",
 					"id": "31248679-c5ce112a-be3c-4b85-ac38-6e2600d98b50",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -1678,14 +1678,14 @@
 						"method": "PUT",
 						"header": [],
 						"url": {
-							"raw": "{{base_url}}/admin/inventory/spa/{id}/restore",
+							"raw": "{{base_url}}/admin/inventory/cafe/{id}/restore",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
 								"inventory",
-								"spa",
+								"cafe",
 								"{id}",
 								"restore"
 							]
