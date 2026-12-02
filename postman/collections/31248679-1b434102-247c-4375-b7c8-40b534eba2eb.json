@@ -7,133 +7,140 @@
 	"item": [
 		{
 			"name": "CLIENTES",
-			"item": [],
+			"item": [
+				{
+					"name": "Registro Clientes",
+					"id": "31248679-2b669cc5-ad7c-4189-ac07-495f34a5fa3f",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/register",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login Cliente",
+					"id": "31248679-b639c2f9-5ff5-4225-aa40-d4f4c811c20d",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
+		},
+		{
+			"name": "MIEMBROS",
+			"item": [
+				{
+					"name": "Registro Miembros",
+					"id": "31248679-e3d07349-a9a0-4c9d-8d7f-6775e3a9776b",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Maria\",\n    \"last_name\": \"Lopez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": true\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/register",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login Miembro",
+					"id": "31248679-3246c233-08af-49b9-b043-3c0c40ad0328",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
 		},
 		{
 			"name": "New Folder",
 			"item": [],
-			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
-		},
-		{
-			"name": "Register Customer",
-			"id": "31248679-2b669cc5-ad7c-4189-ac07-495f34a5fa3f",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "{{base_url}}/register",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"register"
-					]
-				}
-			},
-			"response": []
-		},
-		{
-			"name": "Registro Miembros",
-			"id": "31248679-e3d07349-a9a0-4c9d-8d7f-6775e3a9776b",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\n    \"name\": \"Maria\",\n    \"last_name\": \"Lopez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": true\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "{{base_url}}/register",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"register"
-					]
-				}
-			},
-			"response": []
-		},
-		{
-			"name": "Login Cliente",
-			"id": "31248679-b639c2f9-5ff5-4225-aa40-d4f4c811c20d",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "{{base_url}}/login",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"login"
-					]
-				}
-			},
-			"response": []
-		},
-		{
-			"name": "Login Miembro",
-			"id": "31248679-3246c233-08af-49b9-b043-3c0c40ad0328",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "{{base_url}}/login",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"login"
-					]
-				}
-			},
-			"response": []
+			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
 		}
 	],
 	"event": [
