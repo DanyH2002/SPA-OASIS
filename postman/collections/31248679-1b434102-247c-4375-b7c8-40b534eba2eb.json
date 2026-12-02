@@ -234,6 +234,29 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Cancelar Reserva",
+					"id": "31248679-13718917-7faf-4465-a22c-370e3a5c3adb",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/reservations/{{reservation_id}}/cancel",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"reservations",
+								"{{reservation_id}}",
+								"cancel"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-1b5d9072-4dfa-4679-ad43-14cc10d24da7"
@@ -463,6 +486,29 @@
 							],
 							"path": [
 								"reservations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Cancelar Reserva Copy",
+					"id": "31248679-8cc19d93-be5f-486c-b831-810c5aeb7291",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/reservations/{{reservation_id}}/cancel",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"reservations",
+								"{{reservation_id}}",
+								"cancel"
 							]
 						}
 					},
