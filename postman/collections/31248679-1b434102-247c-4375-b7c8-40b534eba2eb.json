@@ -1032,8 +1032,41 @@
 						"disableBodyPruning": true
 					},
 					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "8|2sNTloRFdVcUSZZkcsvIBv28mDPCZtItdV2C1Sez1501ce22",
+									"type": "string"
+								}
+							]
+						},
 						"method": "POST",
 						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Prueba",
+									"type": "text",
+									"uuid": "ba402f6e-0c1e-4c6d-9f6d-d0e49e8c1806"
+								},
+								{
+									"key": "price",
+									"value": "80",
+									"type": "text",
+									"uuid": "0ba23c6d-7834-4096-9a33-18047d4dcf75"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"uuid": "9aa4bf1b-eac9-43a6-bfe1-1c5a4bf33ba1",
+									"src": "postman-cloud:///1f07d5a9-ce69-4090-8db8-9858d76183a3"
+								}
+							]
+						},
 						"url": {
 							"raw": "{{base_url}}/admin/menu",
 							"host": [
