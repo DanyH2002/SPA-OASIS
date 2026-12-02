@@ -19,7 +19,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
+							"raw": "{\n    \"name\": \"Daniela\",\n    \"last_name\": \"Luna\",\n    \"email\": \"danielacrisantoluna@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4155666299\",\n    \"birth_date\": \"2002-12-26\",\n    \"gender\": \"Femenino\",\n    \"is_member\": false\n}",
 							"options": {
 								"raw": {
 									"language": "json"
