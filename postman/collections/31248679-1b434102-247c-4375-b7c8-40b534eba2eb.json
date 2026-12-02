@@ -6,7 +6,7 @@
 	},
 	"item": [
 		{
-			"name": "Register",
+			"name": "Register Customer",
 			"id": "31248679-2b669cc5-ad7c-4189-ac07-495f34a5fa3f",
 			"protocolProfileBehavior": {
 				"disableBodyPruning": true
@@ -50,6 +50,18 @@
 		{
 			"name": "Login Miembro",
 			"id": "31248679-3246c233-08af-49b9-b043-3c0c40ad0328",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Registro Miembros",
+			"id": "31248679-e3d07349-a9a0-4c9d-8d7f-6775e3a9776b",
 			"protocolProfileBehavior": {
 				"disableBodyPruning": true
 			},
