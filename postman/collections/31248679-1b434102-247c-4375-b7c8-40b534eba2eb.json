@@ -1504,7 +1504,7 @@
 		{
 			"listen": "prerequest",
 			"script": {
-				"id": "3145c00d-037d-456b-8d13-cc7a653329c8",
+				"id": "26401b53-1b6f-4755-8a09-674e5a76b3b9",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -1516,7 +1516,7 @@
 		{
 			"listen": "test",
 			"script": {
-				"id": "dfc49930-ad37-4f85-a125-a02dbd8896d0",
+				"id": "65a0d219-6624-41c6-9a01-61612b3757f0",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
