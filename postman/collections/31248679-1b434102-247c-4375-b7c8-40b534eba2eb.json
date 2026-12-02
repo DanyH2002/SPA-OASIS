@@ -12,8 +12,26 @@
 				"disableBodyPruning": true
 			},
 			"request": {
-				"method": "GET",
-				"header": []
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Juan\",\n    \"last_name\": \"Pérez\",\n    \"second_last_name\": \"Gómez\",\n    \"email\": \"juan@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551234567\",\n    \"birth_date\": \"1990-05-15\",\n    \"gender\": \"Masculino\",\n    \"is_member\": false\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/registe",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"registe"
+					]
+				}
 			},
 			"response": []
 		},
