@@ -1128,20 +1128,21 @@
 							]
 						},
 						"url": {
-							"raw": "{{base_url}}/admin/services",
+							"raw": "{{base_url}}/admin/services/1",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
-								"services"
+								"services",
+								"1"
 							]
 						}
 					},
 					"response": []
 				},
 				{
-					"name": "Actualizar Servicio Copy",
+					"name": "Eliminar Servicio",
 					"id": "31248679-358d7a27-19db-40e2-ac2f-4535f419884f",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -1157,7 +1158,7 @@
 								}
 							]
 						},
-						"method": "PUT",
+						"method": "DELETE",
 						"header": [],
 						"body": {
 							"mode": "formdata",
@@ -1191,20 +1192,21 @@
 							]
 						},
 						"url": {
-							"raw": "{{base_url}}/admin/services",
+							"raw": "{{base_url}}/admin/services/1",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
-								"services"
+								"services",
+								"1"
 							]
 						}
 					},
 					"response": []
 				},
 				{
-					"name": "Actualizar Servicio Copy 2",
+					"name": "Restaurar Servicio",
 					"id": "31248679-d86eba71-d854-4aac-8e4f-42d1503ae561",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -1254,13 +1256,15 @@
 							]
 						},
 						"url": {
-							"raw": "{{base_url}}/admin/services",
+							"raw": "{{base_url}}/admin/services/1/restores",
 							"host": [
 								"{{base_url}}"
 							],
 							"path": [
 								"admin",
-								"services"
+								"services",
+								"1",
+								"restores"
 							]
 						}
 					},
