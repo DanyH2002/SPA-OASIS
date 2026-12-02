@@ -937,36 +937,6 @@
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
-		},
-		{
-			"name": "Registro",
-			"id": "31248679-d0aa211a-110f-4e3b-8f55-0f951db5629f",
-			"protocolProfileBehavior": {
-				"disableBodyPruning": true
-			},
-			"request": {
-				"method": "POST",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\n    \"name\": \"Raquel\",\n    \"last_name\": \"Crisanto\",\n    \"second_last_name\": \"Luna\",\n    \"email\": \"raquellluna023@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4151268381\",\n    \"birth_date\": \"2006-05-22\",\n    \"gender\": \"Femenino\",\n    \"is_member\": true\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "{{base_url}}/register",
-					"host": [
-						"{{base_url}}"
-					],
-					"path": [
-						"register"
-					]
-				}
-			},
-			"response": []
 		}
 	],
 	"event": [
