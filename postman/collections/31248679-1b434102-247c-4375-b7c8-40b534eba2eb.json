@@ -251,6 +251,40 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Crear Servicio",
+					"id": "31248679-e9c6028c-fe76-4118-980a-7e0fcad4a45b",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"services"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"id": "31248679-acb6d14e-d937-40c3-84aa-200e5c778bfd",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
