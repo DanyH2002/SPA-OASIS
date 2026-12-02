@@ -9,7 +9,7 @@
 		{
 			"listen": "prerequest",
 			"script": {
-				"id": "b4d6d267-3fd4-4df4-9991-1eaa6499233b",
+				"id": "ce7a8c0c-95f5-4d5d-a209-dac7a2d1efda",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -21,7 +21,7 @@
 		{
 			"listen": "test",
 			"script": {
-				"id": "b7b69ebb-b96b-4342-bf0b-a0044142cd25",
+				"id": "10bb66bb-2b0d-4e67-bd48-8804a625c7b4",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -38,6 +38,33 @@
 		},
 		{
 			"key": "token",
+			"value": ""
+		},
+		{
+			"key": "client_id",
+			"value": ""
+		},
+		{
+			"key": "therapist_id",
+			"value": ""
+		},
+		{
+			"key": "service_id",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "menu_id",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "reservation_id",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "order_id",
 			"value": "",
 			"type": "default"
 		}
