@@ -1387,14 +1387,46 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Ver Total Mantenimiento",
 					"id": "31248679-50a62a67-26e1-45aa-a384-0f0d84557234",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
 						"method": "GET",
-						"header": []
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/maintenance-totals",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"maintenance-totals"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Total Reservaciones",
+					"id": "31248679-eb79f24a-2ad9-473b-bce0-9b546fba032f",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/reservations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"reservations"
+							]
+						}
 					},
 					"response": []
 				}
