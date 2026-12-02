@@ -69,7 +69,7 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Ver Menu",
 					"id": "31248679-11bf7311-4ce3-461b-b3ca-5469c54055b6",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
@@ -143,6 +143,18 @@
 								"login"
 							]
 						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Menu",
+					"id": "31248679-06618752-460a-4295-9a41-2b02a80831b0",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": []
 					},
 					"response": []
 				}
