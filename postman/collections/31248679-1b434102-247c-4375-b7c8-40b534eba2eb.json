@@ -586,27 +586,6 @@
 						}
 					},
 					"response": []
-				},
-				{
-					"name": "LogOut Copy",
-					"id": "31248679-4e1a3bc3-98b2-4f93-903a-28e00e7828be",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "POST",
-						"header": [],
-						"url": {
-							"raw": "{{base_url}}/logout",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"logout"
-							]
-						}
-					},
-					"response": []
 				}
 			],
 			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
@@ -920,6 +899,37 @@
 								"therapist",
 								"reservations",
 								"{{reservation_id}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Perfil",
+					"id": "31248679-b4a2ac9d-5c97-4f8d-8181-963c3e6cb570",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"name\": \"Juan Carlos\", \"phone\": \"5559999999\" }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/profile/{{client_id}}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"profile",
+								"{{client_id}}"
 							]
 						}
 					},
@@ -2043,6 +2053,27 @@
 								"users",
 								"4",
 								"disable"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogOut",
+					"id": "31248679-4e1a3bc3-98b2-4f93-903a-28e00e7828be",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/logout",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"logout"
 							]
 						}
 					},
