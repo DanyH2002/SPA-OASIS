@@ -111,14 +111,32 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Crear Orden",
 					"id": "31248679-58247004-9ec6-4a8d-8f4e-045e6c664efc",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
-						"method": "GET",
-						"header": []
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id_menu\": {{menu_id}}, \"quantity\": 2 }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders"
+							]
+						}
 					},
 					"response": []
 				}
@@ -413,6 +431,27 @@
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
+		},
+		{
+			"name": "Crear Orden",
+			"id": "31248679-e2074462-07fa-4122-84d4-759939e622d8",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/orders",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"orders"
+					]
+				}
+			},
+			"response": []
 		},
 		{
 			"name": "Registro",
