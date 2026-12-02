@@ -370,6 +370,206 @@
 			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
 		},
 		{
+			"name": "BARRA",
+			"item": [
+				{
+					"name": "Login Barra",
+					"id": "31248679-dde512b5-2e5a-43cc-b7e8-b3b0e343b507",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Menu",
+					"id": "31248679-73eca85d-e5d6-4701-b11e-26aa8b0a08a2",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/menu",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"menu"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Crear orden",
+					"id": "31248679-3e7530e5-2c94-4269-b67d-706d6ce068bf",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id_users\": {{client_id}}, \"id_menu\": {{menu_id}}, \"quantity\": 1 }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/bar/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"bar",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver ordenes",
+					"id": "31248679-5cb3f2ca-3da8-41cc-93c8-c0c47f13a9ec",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/bar/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"bar",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Cambiar Status",
+					"id": "31248679-df53b65c-4531-4189-8623-c0b86ae2794e",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"status\": \"Entregada\" }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/bar/orders/{{order_id}}/status",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"bar",
+								"orders",
+								"{{order_id}}",
+								"status"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"id": "31248679-5f6aa675-3266-4762-9301-87077f53ca06"
+		},
+		{
+			"name": "TERAPEUTA",
+			"item": [
+				{
+					"name": "Login Terapeuta",
+					"id": "31248679-fa11e279-dca2-4c23-a2e3-67e1e5778761",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Servicios",
+					"id": "31248679-d2527a2b-bed8-4f08-b596-16b9dcaac2dd",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/services",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"services"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
+		},
+		{
 			"name": "ADMINISTRADOR",
 			"item": [
 				{
@@ -549,120 +749,6 @@
 				}
 			],
 			"id": "31248679-fbef1b78-fb7f-422c-b1ca-4e6480d38609"
-		},
-		{
-			"name": "BARRA",
-			"item": [
-				{
-					"name": "Login Barra",
-					"id": "31248679-dde512b5-2e5a-43cc-b7e8-b3b0e343b507",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "POST",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
-							"options": {
-								"raw": {
-									"language": "json"
-								}
-							}
-						},
-						"url": {
-							"raw": "{{base_url}}/login",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"login"
-							]
-						}
-					},
-					"response": []
-				},
-				{
-					"name": "Ver Menu",
-					"id": "31248679-73eca85d-e5d6-4701-b11e-26aa8b0a08a2",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "GET",
-						"header": [],
-						"url": {
-							"raw": "{{base_url}}/menu",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"menu"
-							]
-						}
-					},
-					"response": []
-				}
-			],
-			"id": "31248679-5f6aa675-3266-4762-9301-87077f53ca06"
-		},
-		{
-			"name": "TERAPEUTA",
-			"item": [
-				{
-					"name": "Login Terapeuta",
-					"id": "31248679-fa11e279-dca2-4c23-a2e3-67e1e5778761",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "POST",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
-							"options": {
-								"raw": {
-									"language": "json"
-								}
-							}
-						},
-						"url": {
-							"raw": "{{base_url}}/login",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"login"
-							]
-						}
-					},
-					"response": []
-				},
-				{
-					"name": "Ver Servicios",
-					"id": "31248679-d2527a2b-bed8-4f08-b596-16b9dcaac2dd",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "GET",
-						"header": [],
-						"url": {
-							"raw": "{{base_url}}/services",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"services"
-							]
-						}
-					},
-					"response": []
-				}
-			],
-			"id": "31248679-4e5c9998-e960-4b11-806f-75ae02fdd90e"
 		},
 		{
 			"name": "Registro",
