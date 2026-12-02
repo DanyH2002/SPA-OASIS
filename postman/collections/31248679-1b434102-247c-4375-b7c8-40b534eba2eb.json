@@ -1508,39 +1508,6 @@
 					"response": []
 				},
 				{
-					"name": "Actualizar Inventario SPA Copy",
-					"id": "31248679-75e5a194-081c-42f0-9fb9-b3ab7e54facd",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "PUT",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": "{ \"quantity\": 25 }",
-							"options": {
-								"raw": {
-									"language": "json"
-								}
-							}
-						},
-						"url": {
-							"raw": "{{base_url}}/admin/inventory/spa/{id}",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"admin",
-								"inventory",
-								"spa",
-								"{id}"
-							]
-						}
-					},
-					"response": []
-				},
-				{
 					"name": "Eliminar Item SPA",
 					"id": "31248679-f2370ab1-6fab-4525-98e1-48d8ab68a58c",
 					"protocolProfileBehavior": {
@@ -1639,6 +1606,88 @@
 								"admin",
 								"inventory",
 								"cafe"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Inventario Cafe",
+					"id": "31248679-75e5a194-081c-42f0-9fb9-b3ab7e54facd",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"quantity\": 15 }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/cafe/{id}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"cafe",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Eliminar Item SPA Copy",
+					"id": "31248679-dc33870e-a167-4e77-848b-435ba072cf51",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Reactivar Item SPA Copy",
+					"id": "31248679-c5ce112a-be3c-4b85-ac38-6e2600d98b50",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}/restore",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}",
+								"restore"
 							]
 						}
 					},
