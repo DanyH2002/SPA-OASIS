@@ -2,19 +2,14 @@
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\AdministratorController;
-use App\Http\Controllers\InventoryController;
-use App\Http\Controllers\MaintenanceController;
-use App\Http\Controllers\MenuController;
-use App\Http\Controllers\OrdersController;
-use App\Http\Controllers\ReservationsController;
-use App\Http\Controllers\ServicesController;
-use App\Http\Controllers\UsersController;
-
-
-// Route::get('/user', function (Request $request) {
-// return $request->user();
-// })->middleware('auth:sanctum');
+use App\Http\Controllers\api\AdministratorController;
+use App\Http\Controllers\api\InventoryController;
+use App\Http\Controllers\api\MaintenanceController;
+use App\Http\Controllers\api\MenuController;
+use App\Http\Controllers\api\OrdersController;
+use App\Http\Controllers\api\ReservationsController;
+use App\Http\Controllers\api\ServicesController;
+use App\Http\Controllers\api\UsersController;
 
 //* Rutas publicas
 Route::post('/register', [UsersController::class, 'register']);
