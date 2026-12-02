@@ -565,6 +565,27 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "LogOut Copy",
+					"id": "31248679-0f64a148-3a17-46fe-aade-5f31de57088b",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/logout",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"logout"
+							]
+						}
+					},
+					"response": []
 				}
 			],
 			"id": "31248679-0382f1b6-ea55-46de-a4fd-37bb72490142"
@@ -1945,6 +1966,31 @@
 							"path": [
 								"admin",
 								"reservations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Desactivar usuario",
+					"id": "31248679-84b8bf31-6e50-4262-9fd0-b959dd8abdae",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin//users/4/disable",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"",
+								"users",
+								"4",
+								"disable"
 							]
 						}
 					},
