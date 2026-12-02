@@ -1452,38 +1452,6 @@
 					"response": []
 				},
 				{
-					"name": "Crear Item CAFE",
-					"id": "31248679-0857ac49-56d6-454c-9e7c-472248d21970",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "POST",
-						"header": [],
-						"body": {
-							"mode": "raw",
-							"raw": "{\n    \"name\": \"Aceite de oliva\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
-							"options": {
-								"raw": {
-									"language": "json"
-								}
-							}
-						},
-						"url": {
-							"raw": "{{base_url}}/admin/inventory/cafe",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"admin",
-								"inventory",
-								"cafe"
-							]
-						}
-					},
-					"response": []
-				},
-				{
 					"name": "Ver Inventario SPA",
 					"id": "31248679-0f7b2413-4eb7-4de0-9077-9086d0dcd27c",
 					"protocolProfileBehavior": {
@@ -1501,29 +1469,6 @@
 								"admin",
 								"inventory",
 								"spa"
-							]
-						}
-					},
-					"response": []
-				},
-				{
-					"name": "Ver Inventario Cafe",
-					"id": "31248679-76dc16d3-5a3e-4eca-ae01-a46a805000d1",
-					"protocolProfileBehavior": {
-						"disableBodyPruning": true
-					},
-					"request": {
-						"method": "GET",
-						"header": [],
-						"url": {
-							"raw": "{{base_url}}/admin/inventory/cafe",
-							"host": [
-								"{{base_url}}"
-							],
-							"path": [
-								"admin",
-								"inventory",
-								"cafe"
 							]
 						}
 					},
@@ -1606,6 +1551,61 @@
 								"spa",
 								"{id}",
 								"restore"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Crear Item CAFE",
+					"id": "31248679-0857ac49-56d6-454c-9e7c-472248d21970",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Aceite de oliva\",\n    \"quantity\": 20,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 150.50,\n    \"purchase_date\": \"2026-11-01\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/cafe",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"cafe"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ver Inventario Cafe",
+					"id": "31248679-76dc16d3-5a3e-4eca-ae01-a46a805000d1",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/cafe",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"cafe"
 							]
 						}
 					},
