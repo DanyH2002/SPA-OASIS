@@ -141,6 +141,36 @@
 			"name": "ADMINISTRADOR",
 			"item": [
 				{
+					"name": "Login",
+					"id": "31248679-5d4a7204-8961-4d67-b587-0f5c99c81b07",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@oasis.com\",\n    \"password\": \"password123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/login",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
 					"name": "Crear Terapeuta",
 					"id": "31248679-800286ee-90b2-4ece-9bbe-59cfc27b51c4",
 					"protocolProfileBehavior": {
@@ -182,14 +212,43 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
-					"id": "31248679-5d4a7204-8961-4d67-b587-0f5c99c81b07",
+					"name": "Crear Barra",
+					"id": "31248679-585aec20-dc33-4ce7-afd4-8bc60d4a3f04",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
 					"request": {
-						"method": "GET",
-						"header": []
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Ana\",\n    \"last_name\": \"López\",\n    \"second_last_name\": \"Ruiz\",\n    \"email\": \"ana.terapeuta@test.com\",\n    \"password\": \"password123\",\n    \"phone\": \"5551112222\",\n    \"birth_date\": \"1988-03-10\",\n    \"gender\": \"Femenino\",\n    \"is_bar\": false\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/users",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"users"
+							]
+						}
 					},
 					"response": []
 				}
