@@ -1149,8 +1149,33 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "Reactivar Item SPA",
 					"id": "31248679-442d1c00-e656-45a8-91e5-ce7b16d881c7",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/admin/inventory/spa/{id}/restore",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"admin",
+								"inventory",
+								"spa",
+								"{id}",
+								"restore"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Subir Archivo Mantenimiento",
+					"id": "31248679-51a90b83-ab95-4fdb-b2df-c5c114fd3653",
 					"protocolProfileBehavior": {
 						"disableBodyPruning": true
 					},
