@@ -866,10 +866,7 @@
 							"script": {
 								"id": "2533094d-a8ba-4db2-a099-a08f0da6b562",
 								"exec": [
-									"const res = pm.response.json();",
-									"if (res.token) {",
-									"    pm.environment.set(\"token\", res.token);",
-									"}"
+									""
 								],
 								"type": "text/javascript",
 								"packages": {},
@@ -1507,7 +1504,7 @@
 		{
 			"listen": "prerequest",
 			"script": {
-				"id": "ce7a8c0c-95f5-4d5d-a209-dac7a2d1efda",
+				"id": "3145c00d-037d-456b-8d13-cc7a653329c8",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -1519,7 +1516,7 @@
 		{
 			"listen": "test",
 			"script": {
-				"id": "10bb66bb-2b0d-4e67-bd48-8804a625c7b4",
+				"id": "dfc49930-ad37-4f85-a125-a02dbd8896d0",
 				"type": "text/javascript",
 				"packages": {},
 				"requests": {},
@@ -1548,23 +1545,19 @@
 		},
 		{
 			"key": "service_id",
-			"value": "",
-			"type": "default"
+			"value": ""
 		},
 		{
 			"key": "menu_id",
-			"value": "",
-			"type": "default"
+			"value": ""
 		},
 		{
 			"key": "reservation_id",
-			"value": "",
-			"type": "default"
+			"value": ""
 		},
 		{
 			"key": "order_id",
-			"value": "",
-			"type": "default"
+			"value": ""
 		}
 	]
 }
