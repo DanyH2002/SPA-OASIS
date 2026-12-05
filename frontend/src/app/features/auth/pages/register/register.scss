@@ -1,0 +1,45 @@
+@import '../login/login.scss';
+
+.register-box {
+  max-width: 650px;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+
+  .form-group {
+    flex: 1;
+  }
+}
+
+.file-group {
+  margin-top: 1rem;
+
+  .file-input {
+    font-size: 0.85rem;
+    color: var(--oasis-brown-light);
+  }
+}
+
+.member-group {
+  margin-top: 1rem;
+
+  .radio-buttons {
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+
+    .radio-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      label {
+        font-family: var(--font-body);
+        font-size: 0.9rem;
+        color: var(--oasis-brown);
+      }
+    }
+  }
+}

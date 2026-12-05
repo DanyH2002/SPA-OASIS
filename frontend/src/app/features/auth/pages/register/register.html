@@ -1,0 +1,104 @@
+<div class="login-container">
+  <!-- Lado izquierdo: Formulario -->
+  <div class="login-form-side">
+    <div class="login-box register-box">
+      <div class="brand">
+        <h1>CREAR CUENTA</h1>
+        <p>Bienvenido a Spa Oasis</p>
+      </div>
+
+      <form (ngSubmit)="onSubmit()">
+        <!-- Nombre -->
+        <div class="form-group">
+          <label>NOMBRE</label>
+          <input type="text" pInputText [(ngModel)]="user.name" name="name" placeholder="Tu nombre" required />
+        </div>
+
+        <!-- Apellidos -->
+        <div class="form-row">
+          <div class="form-group">
+            <label>APELLIDO PATERNO</label>
+            <input type="text" pInputText [(ngModel)]="user.last_name" name="last_name" placeholder="Apellido paterno"
+              required />
+          </div>
+          <div class="form-group">
+            <label>APELLIDO MATERNO</label>
+            <input type="text" pInputText [(ngModel)]="user.second_last_name" name="second_last_name"
+              placeholder="Apellido materno" />
+          </div>
+        </div>
+
+        <!-- Correo y Teléfono -->
+        <div class="form-row">
+          <div class="form-group">
+            <label>CORREO</label>
+            <input type="email" pInputText [(ngModel)]="user.email" name="email" placeholder="Correo electrónico"
+              required />
+          </div>
+          <div class="form-group">
+            <label>CONTRASEÑA</label>
+            <input type="password" pPassword [(ngModel)]="user.password" name="password" placeholder="Contraseña"
+              required />
+          </div>
+        </div>
+
+        <!-- Fecha de nacimiento y Contraseña -->
+        <div class="form-row">
+          <div class="form-group">
+            <label>GÉNERO</label>
+            <select pInputText [(ngModel)]="user.gender" name="gender" required>
+              <option value="" disabled selected>Selecciona tu género</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Femenino">Femenino</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>FECHA DE NACIMIENTO</label>
+            <input type="date" pInputText [(ngModel)]="user.birth_date" name="birth_date" required />
+          </div>
+          <div class="form-group">
+            <label>TELÉFONO</label>
+            <input type="text" pInputText [(ngModel)]="user.phone" name="phone" placeholder="Teléfono" required />
+          </div>
+        </div>
+
+
+
+        <!-- Foto de perfil (Opcional) -->
+        <div class="form-group file-group">
+          <label>FOTO DE PERFIL (Opcional)</label>
+          <input type="file" (change)="onFileSelected($event)" accept="image/*" class="file-input" />
+        </div>
+
+        <!-- Pregunta de Miembro -->
+        <div class="form-group member-group">
+          <label>¿Te gustaría ser miembro?</label>
+          <div class="radio-buttons">
+            <div class="radio-item">
+              <input type="radio" id="member-si" name="is_member" [value]="true" [(ngModel)]="user.is_member" />
+              <label for="member-si">Sí</label>
+            </div>
+            <div class="radio-item">
+              <input type="radio" id="member-no" name="is_member" [value]="false" [(ngModel)]="user.is_member" />
+              <label for="member-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button pButton type="submit" label="REGISTRARSE" class="btn-login"></button>
+          <a routerLink="/login" class="link-register">YA TENGO CUENTA</a>
+        </div>
+
+        @if (errorMessage) {
+        <div class="error-message">{{ errorMessage }}</div>
+        }
+      </form>
+    </div>
+  </div>
+
+  <!-- Lado derecho: Imagen -->
+  <div class="login-image-side">
+    <img src="../../../../../assets/images/Spa_oasis_logo.jpg" alt="Spa Oasis" />
+  </div>
+</div>

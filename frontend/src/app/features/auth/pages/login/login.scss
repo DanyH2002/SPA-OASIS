@@ -1,0 +1,118 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--oasis-cream);
+}
+
+.login-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 3rem;
+
+  h1 {
+    font-size: 2rem;
+    color: var(--oasis-brown);
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--oasis-brown-light);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+
+  label {
+    display: block;
+    font-family: var(--font-title);
+    color: var(--oasis-brown);
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+  }
+
+  input {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: transparent !important;
+    border: 1px solid var(--oasis-brown-light) !important;
+    border-radius: 0;
+    font-family: var(--font-body);
+  }
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+
+  .btn-login {
+    background-color: var(--oasis-green) !important;
+    color: white;
+    font-family: var(--font-title);
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    letter-spacing: 1px;
+  }
+
+  .link-register {
+    color: var(--oasis-brown-light);
+    font-size: 0.8rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    &:hover {
+      color: var(--oasis-green);
+    }
+  }
+}
+
+.error-message {
+  margin-top: 1rem;
+  color: #d9534f;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Lado derecho: Imagen */
+.login-image-side {
+  flex: 1;
+  background-color: var(--oasis-sand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-image-side {
+    display: none;
+  }
+}

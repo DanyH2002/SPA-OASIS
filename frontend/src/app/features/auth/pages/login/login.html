@@ -1,0 +1,39 @@
+<div class="login-container">
+  <!-- Lado izquierdo: Formulario -->
+  <div class="login-form-side">
+    <div class="login-box">
+      <!-- Logo e texto -->
+      <div class="brand">
+        <h1>INICIAR SESIÓN</h1>
+        <p>Bienvenido a Spa Oasis</p>
+      </div>
+
+      <form (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label>USUARIO</label>
+          <input type="email" pInputText [(ngModel)]="email" name="email" placeholder="Correo electrónico" required />
+        </div>
+
+        <div class="form-group">
+          <label>CONTRASEÑA</label>
+          <input type="password" pPassword [(ngModel)]="password" name="password" placeholder="Contraseña" required />
+        </div>
+
+        <div class="form-actions">
+          <button pButton type="submit" label="ENTRAR" class="btn-login"></button>
+          <a href="/register" class="link-register">CREAR CUENTA</a>
+        </div>
+
+        <!-- Mensaje de error (si falla el login) -->
+        @if (errorMessage) {
+        <div class="error-message">{{ errorMessage }}</div>
+        }
+      </form>
+    </div>
+  </div>
+
+  <!-- Lado derecho: Imagen -->
+  <div class="login-image-side">
+    <img src="../../../../../assets/images/Spa_oasis_logo.jpg" alt="Spa Oasis" />
+  </div>
+</div>
