@@ -1,0 +1,2382 @@
+{
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "exec": [
+          ""
+        ],
+        "packages": {},
+        "requests": {},
+        "type": "text/javascript"
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "exec": [
+          ""
+        ],
+        "packages": {},
+        "requests": {},
+        "type": "text/javascript"
+      }
+    }
+  ],
+  "info": {
+    "_exporter_id": "31248679",
+    "_postman_id": "1b434102-247c-4375-b7c8-40b534eba2eb",
+    "name": "OASIS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "item": [
+        {
+          "name": "Registro Clientes",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Daniela\",\n    \"last_name\": \"Luna\",\n    \"email\": \"danielacrisantoluna@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4155666299\",\n    \"birth_date\": \"2002-12-26\",\n    \"gender\": \"Femenino\",\n    \"is_member\": false\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "register"
+              ],
+              "raw": "{{base_url}}/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login Cliente",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"email\": \"danielacrisantoluna@gmail.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{base_url}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_12kq}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "menu"
+              ],
+              "raw": "{{base_url}}/menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Servicios",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_12kq}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "services"
+              ],
+              "raw": "{{base_url}}/services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Orden",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_19he}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"id_menu\": 2,\n    \"quantity\": 6\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders"
+              ],
+              "raw": "{{base_url}}/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Ordenes",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_12kq}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders"
+              ],
+              "raw": "{{base_url}}/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar Orden",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_12kq}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders",
+                "1",
+                "cancel"
+              ],
+              "raw": "{{base_url}}/orders/1/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Reserva",
+          "protocolProfileBehavior": {
+            "disabledSystemHeaders": {}
+          },
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0e6c}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"id_services\": 1,\n    \"date\": \"2026-12-15 10:00:00\"\n}"
+            },
+            "header": [
+              {
+                "disabled": true,
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations"
+              ],
+              "raw": "{{base_url}}/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Reservas",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_19he}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations"
+              ],
+              "raw": "{{base_url}}/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0e6c}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations",
+                "2",
+                "cancel"
+              ],
+              "raw": "{{base_url}}/reservations/2/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "LogOut",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0e6c}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "logout"
+              ],
+              "raw": "{{base_url}}/logout"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "CLIENTES"
+    },
+    {
+      "item": [
+        {
+          "name": "Registro Miembros",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Hulda\",\n    \"last_name\": \"Crisanto\",\n    \"email\": \"danielacrisanto26@hotmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4155666299\",\n    \"birth_date\": \"2002-12-26\",\n    \"gender\": \"Femenino\",\n    \"is_member\": true\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "register"
+              ],
+              "raw": "{{base_url}}/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login Miembro",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"email\": \"danielacrisanto26@hotmail.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{base_url}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "menu"
+              ],
+              "raw": "{{base_url}}/menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Servicios",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "services"
+              ],
+              "raw": "{{base_url}}/services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Orden",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"id_menu\": 2, \"quantity\": 4 }"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders"
+              ],
+              "raw": "{{base_url}}/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Ordenes",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders"
+              ],
+              "raw": "{{base_url}}/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar Orden",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders",
+                "5",
+                "cancel"
+              ],
+              "raw": "{{base_url}}/orders/5/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"id_services\": 1,\n    \"date\": \"2026-12-11 14:00:00\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations"
+              ],
+              "raw": "{{base_url}}/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Reservas",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations"
+              ],
+              "raw": "{{base_url}}/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reservations",
+                "3",
+                "cancel"
+              ],
+              "raw": "{{base_url}}/reservations/3/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Perfil",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"name\": \"Juan Carlos\", \"phone\": \"5559999999\" }"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "{{client_id}}"
+              ],
+              "raw": "{{base_url}}/profile/{{client_id}}"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "LogOut",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0spr}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "logout"
+              ],
+              "raw": "{{base_url}}/logout"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "MIEMBROS"
+    },
+    {
+      "item": [
+        {
+          "name": "Login Barra",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"email\": \"huldadcluna@outlook.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{base_url}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0gsv}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "menu"
+              ],
+              "raw": "{{base_url}}/menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear orden",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0gsv}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"id_users\": 4, \"id_menu\": 1, \"quantity\": 2 }"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "bar",
+                "orders"
+              ],
+              "raw": "{{base_url}}/bar/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver ordenes",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0gsv}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "bar",
+                "orders"
+              ],
+              "raw": "{{base_url}}/bar/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cambiar Status",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0gsv}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"status\": \"Cancelada\" }"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "bar",
+                "orders",
+                "6",
+                "status"
+              ],
+              "raw": "{{base_url}}/bar/orders/6/status"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Perfil",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"name\": \"Juan Carlos\", \"phone\": \"5559999999\" }"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "{{client_id}}"
+              ],
+              "raw": "{{base_url}}/profile/{{client_id}}"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "BARRA"
+    },
+    {
+      "item": [
+        {
+          "name": "Login Terapeuta",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"email\": \"crisantoraquel60@gmail.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{base_url}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Servicios",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_065y}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "services"
+              ],
+              "raw": "{{base_url}}/services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Reservas Asignadas",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0sni}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "therapist",
+                "reservations"
+              ],
+              "raw": "{{base_url}}/therapist/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Pagar Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_065y}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"status\": \"Pagado\" }"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "therapist",
+                "reservations",
+                "4"
+              ],
+              "raw": "{{base_url}}/therapist/reservations/4"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Liberar Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_065y}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "therapist",
+                "reservations",
+                "1"
+              ],
+              "raw": "{{base_url}}/therapist/reservations/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Perfil",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"name\": \"Juan Carlos\", \"phone\": \"5559999999\" }"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "{{client_id}}"
+              ],
+              "raw": "{{base_url}}/profile/{{client_id}}"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Reserva",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0sni}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"id_users\": 4,\n    \"id_services\": 2,\n    \"date\": \"2026-12-19 13:30:00\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "therapist",
+                "reservations"
+              ],
+              "raw": "{{base_url}}/therapist/reservations"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "TERAPEUTA"
+    },
+    {
+      "item": [
+        {
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  ""
+                ],
+                "packages": {},
+                "requests": {},
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "name": "Login",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"email\": \"raquelluna023@gmail.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{base_url}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Terapeuta",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0blo}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Raquel\",\n    \"last_name\": \"Luna\",\n    \"second_last_name\": \"Crisanto\",\n    \"email\": \"crisantoraquel60@gmail.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4151113537\",\n    \"birth_date\": \"1988-03-10\",\n    \"gender\": \"Femenino\",\n    \"is_bar\": false\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "users"
+              ],
+              "raw": "{{base_url}}/admin/users"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Barra",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0blo}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Daniela\",\n    \"last_name\": \"Crisanto\",\n    \"second_last_name\": \"Luna\",\n    \"email\": \"huldadcluna@outlook.com\",\n    \"password\": \"password123\",\n    \"phone\": \"4155666299\",\n    \"birth_date\": \"1988-03-10\",\n    \"gender\": \"Femenino\",\n    \"is_bar\": true\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "users"
+              ],
+              "raw": "{{base_url}}/admin/users"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Servicio",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "formdata": [
+                {
+                  "key": "name",
+                  "type": "text",
+                  "uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4",
+                  "value": "Prueba 2"
+                },
+                {
+                  "key": "description",
+                  "type": "text",
+                  "uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
+                  "value": "Prueba de agregar servicio 2"
+                },
+                {
+                  "key": "price",
+                  "type": "text",
+                  "uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f",
+                  "value": "200"
+                },
+                {
+                  "key": "image",
+                  "src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
+                  "type": "file",
+                  "uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd"
+                }
+              ],
+              "mode": "formdata"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "services"
+              ],
+              "raw": "{{base_url}}/admin/services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Servicios",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_00qw}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "services"
+              ],
+              "raw": "{{base_url}}/admin/services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Servicio",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "formdata": [
+                {
+                  "key": "name",
+                  "type": "text",
+                  "uuid": "5a9eb03f-8edd-43f3-b364-4c8ee99fdfe4",
+                  "value": "Prueba 2"
+                },
+                {
+                  "disabled": true,
+                  "key": "description",
+                  "type": "text",
+                  "uuid": "cb97095f-309d-4321-90d6-2989e9129d21",
+                  "value": "Prueba de agregar servicio 2"
+                },
+                {
+                  "key": "price",
+                  "type": "text",
+                  "uuid": "2ab1877e-947b-4f3c-96d8-ea6b4b41e64f",
+                  "value": "200"
+                },
+                {
+                  "disabled": true,
+                  "key": "image",
+                  "src": "postman-cloud:///1f07d8cb-23bc-43c0-ad4e-c1fac59caeab",
+                  "type": "file",
+                  "uuid": "1dbe2867-c857-4222-8356-ef40dfacf0fd"
+                }
+              ],
+              "mode": "formdata"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "services",
+                "1"
+              ],
+              "raw": "{{base_url}}/admin/services/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Servicio",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "services",
+                "1"
+              ],
+              "raw": "{{base_url}}/admin/services/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Restaurar Servicio",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "services",
+                "1",
+                "restores"
+              ],
+              "raw": "{{base_url}}/admin/services/1/restores"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "formdata": [
+                {
+                  "key": "name",
+                  "type": "text",
+                  "uuid": "ba402f6e-0c1e-4c6d-9f6d-d0e49e8c1806",
+                  "value": "Prueba"
+                },
+                {
+                  "key": "price",
+                  "type": "text",
+                  "uuid": "0ba23c6d-7834-4096-9a33-18047d4dcf75",
+                  "value": "80"
+                },
+                {
+                  "key": "image",
+                  "src": "postman-cloud:///1f07d5a9-ce69-4090-8db8-9858d76183a3",
+                  "type": "file",
+                  "uuid": "9aa4bf1b-eac9-43a6-bfe1-1c5a4bf33ba1"
+                }
+              ],
+              "mode": "formdata"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "menu"
+              ],
+              "raw": "{{base_url}}/admin/menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_00qw}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "menu"
+              ],
+              "raw": "{{base_url}}/admin/menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "formdata": [
+                {
+                  "key": "name",
+                  "type": "text",
+                  "uuid": "ba402f6e-0c1e-4c6d-9f6d-d0e49e8c1806",
+                  "value": "Prueba"
+                },
+                {
+                  "key": "price",
+                  "type": "text",
+                  "uuid": "0ba23c6d-7834-4096-9a33-18047d4dcf75",
+                  "value": "50"
+                },
+                {
+                  "disabled": true,
+                  "key": "image",
+                  "src": "postman-cloud:///1f07d5a9-ce69-4090-8db8-9858d76183a3",
+                  "type": "file",
+                  "uuid": "9aa4bf1b-eac9-43a6-bfe1-1c5a4bf33ba1"
+                }
+              ],
+              "mode": "formdata"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "menu",
+                "1"
+              ],
+              "raw": "{{base_url}}/admin/menu/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "menu",
+                "1"
+              ],
+              "raw": "{{base_url}}/admin/menu/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Restaurar Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_1506}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "menu",
+                "1",
+                "restores"
+              ],
+              "raw": "{{base_url}}/admin/menu/1/restores"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Item SPA",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Esencia de lavanda\",\n    \"quantity\": 30,\n    \"minimun_quantity\": 10,\n    \"unit_price\": 180.00,\n    \"purchase_date\": \"2026-11-01\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "spa"
+              ],
+              "raw": "{{base_url}}/admin/inventory/spa"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Inventario SPA",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "spa"
+              ],
+              "raw": "{{base_url}}/admin/inventory/spa"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Inventario SPA",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"quantity\": 5 }"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "spa",
+                "2"
+              ],
+              "raw": "{{base_url}}/admin/inventory/spa/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Item SPA",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "spa",
+                "2"
+              ],
+              "raw": "{{base_url}}/admin/inventory/spa/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reactivar Item SPA",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "spa",
+                "2",
+                "restore"
+              ],
+              "raw": "{{base_url}}/admin/inventory/spa/2/restore"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Item CAFE",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\n    \"name\": \"Sal de grano\",\n    \"quantity\": 10,\n    \"minimun_quantity\": 5,\n    \"unit_price\": 20.50,\n    \"purchase_date\": \"2026-11-01\"\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "cafe"
+              ],
+              "raw": "{{base_url}}/admin/inventory/cafe"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Inventario Cafe",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "cafe"
+              ],
+              "raw": "{{base_url}}/admin/inventory/cafe"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar Inventario Cafe",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{ \"quantity\": 7 }"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "cafe",
+                "3"
+              ],
+              "raw": "{{base_url}}/admin/inventory/cafe/3"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar Item Cafe",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "cafe",
+                "3"
+              ],
+              "raw": "{{base_url}}/admin/inventory/cafe/3"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reactivar Item Cafe",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory",
+                "cafe",
+                "3",
+                "restore"
+              ],
+              "raw": "{{base_url}}/admin/inventory/cafe/3/restore"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Subir Archivo Mantenimiento",
+          "protocolProfileBehavior": {
+            "disabledSystemHeaders": {}
+          },
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "formdata": [
+                {
+                  "key": "date",
+                  "type": "text",
+                  "value": "2026-12-01"
+                },
+                {
+                  "key": "file",
+                  "src": [
+                    "postman-cloud:///1f07d5a9-ce69-4090-8db8-9858d76183a3"
+                  ],
+                  "type": "file"
+                },
+                {
+                  "key": "description",
+                  "type": "text",
+                  "value": "Prueba de crear mantenimiento"
+                }
+              ],
+              "mode": "formdata"
+            },
+            "header": [
+              {
+                "disabled": true,
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "maintenance"
+              ],
+              "raw": "{{base_url}}/admin/maintenance"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Mantenimiento",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "maintenance"
+              ],
+              "raw": "{{base_url}}/admin/maintenance"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Archivo de Mantenimiento",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "maintenance",
+                "1",
+                "view"
+              ],
+              "raw": "{{base_url}}/admin/maintenance/1/view"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Descargar Archivo de Mantenimienot",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "maintenance",
+                "1",
+                "download"
+              ],
+              "raw": "{{base_url}}/admin/maintenance/1/download"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Equipo",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "staff-totals"
+              ],
+              "raw": "{{base_url}}/admin/staff-totals"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Consumidores",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0u34}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "clients-by-month"
+              ],
+              "raw": "{{base_url}}/admin/clients-by-month"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Top Servicios",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0d3l}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "top-services"
+              ],
+              "raw": "{{base_url}}/admin/top-services"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Top Menu",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0d3l}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "top-menu"
+              ],
+              "raw": "{{base_url}}/admin/top-menu"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Total Inventario",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "inventory-totals"
+              ],
+              "raw": "{{base_url}}/admin/inventory-totals"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Total Mantenimiento",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0a8w}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "maintenance-totals"
+              ],
+              "raw": "{{base_url}}/admin/maintenance-totals"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver Total Reservaciones",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "reservations"
+              ],
+              "raw": "{{base_url}}/admin/reservations"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Desactivar usuario",
+          "request": {
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "",
+                "users",
+                "4",
+                "disable"
+              ],
+              "raw": "{{base_url}}/admin//users/4/disable"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "LogOut",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0d3l}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "logout"
+              ],
+              "raw": "{{base_url}}/logout"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "ADMINISTRADOR"
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "client_id",
+      "value": ""
+    },
+    {
+      "key": "therapist_id",
+      "value": ""
+    },
+    {
+      "key": "service_id",
+      "value": ""
+    },
+    {
+      "key": "menu_id",
+      "value": ""
+    },
+    {
+      "key": "reservation_id",
+      "value": ""
+    },
+    {
+      "key": "order_id",
+      "value": ""
+    }
+  ]
+}
