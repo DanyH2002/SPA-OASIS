@@ -21,6 +21,12 @@ class ReservationsController extends Controller
         ]);
 
         $service = Service::find($request->id_services);
+        if (!$service) {
+            return response()->json([
+                'status' => 0,
+                'message' => 'El servicio con ese ID no existe'
+            ], 404); // 404 Not Found
+        }
         if (!$service || $service->status !== 'Activo') {
             return response()->json([
                 'status' => 0,
@@ -389,7 +395,7 @@ class ReservationsController extends Controller
         $newTherapist = null;
         foreach ($therapists as $therapist) {
             $conflict = Reservation::where('id_therapist', $therapist->id)
-                ->where('date', $reservation->date)
+                ->where('date', $reservation->date->format('Y-m-d H:i:s')) // <-- Formateado
                 ->whereIn('status', ['No Pagado', 'Pagado'])
                 ->exists();
 

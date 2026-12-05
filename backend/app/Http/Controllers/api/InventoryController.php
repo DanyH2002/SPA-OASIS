@@ -11,7 +11,7 @@ class InventoryController extends Controller
     // Ver inventario SPA
     public function getInventorySpa()
     {
-        $inventory = Inventory::getInventoryByType('spa')->get();
+        $inventory = Inventory::getInventoryByType('spa');
 
         return response()->json([
             'status' => 1,
@@ -23,7 +23,7 @@ class InventoryController extends Controller
     // ver inventarioo CAFE
     public function getInventoryCafe()
     {
-        $inventory = Inventory::getInventoryByType('cafe')->get();
+        $inventory = Inventory::getInventoryByType('cafe');
 
         return response()->json([
             'status' => 1,

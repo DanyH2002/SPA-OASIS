@@ -69,7 +69,7 @@ class User extends Authenticatable
     // Reservas de terspeutas
     public function reservationsAsTherapist()
     {
-        return $this->hasMany(Reservation::class, 'id_therapists');
+        return $this->hasMany(Reservation::class, 'id_therapist');
     }
 
     // Ordenes

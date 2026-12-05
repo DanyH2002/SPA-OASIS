@@ -13,16 +13,20 @@ class RoleMiddleware
      *
      * @param  Closure(Request): (Response)  $next
      */
-    public function handle(Request $request, Closure $next, string $role)
+    public function handle(Request $request, Closure $next, string $roles)
     {
+        // Separamos los roles por el pipe "|"
+        $allowedRoles = explode('|', $roles);
         $user = $request->user();
 
-        if (!$user || !$user->role || $user->role->name !== $role) {
+        // Verificamos si el rol del usuario está en la lista permitida
+        if (!$user || !$user->role || !in_array($user->role->name, $allowedRoles)) {
             return response()->json([
                 'status' => 0,
                 'message' => 'No tienes permiso para acceder a este recurso',
             ], 403);
         }
+
         return $next($request);
     }
 }
