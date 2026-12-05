@@ -1,1 +1,146 @@
 @import "primeicons/primeicons.css";
+
+/* VARIABLES DE MARCA*/
+:root {
+  /* Paleta principal */
+  --oasis-cream: #F5F2EB;
+  /* Fondo general */
+  --oasis-sand: #E8E4D9;
+  /* Fondo secundario / Cards */
+  --oasis-green: #6A7A5D;
+  /* Verde Oliva principal (Botones, Navbar) */
+  --oasis-green-dark: #4D5A43;
+  /* Verde Oliva oscuro (Hover) */
+  --oasis-brown: #4A3E31;
+  /* Café oscuro para textos y bordes */
+  --oasis-brown-light: #8C7B67;
+  /* Café claro para textos secundarios */
+  --oasis-white: #FFFFFF;
+
+  /* Tipografías */
+  --font-title: 'Cinzel', serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+/* RESET Y ESTILOS GLOBALES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--oasis-cream);
+  color: var(--oasis-brown);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-title);
+  font-weight: 600;
+  color: var(--oasis-green);
+  margin-bottom: 1rem;
+}
+
+/* CLASES UTILITARIAS PERSONALIZADAS */
+/* Títulos con el estilo de la propuesta */
+.oasis-title {
+  font-family: var(--font-title);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--oasis-green);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Contenedores tipo tarjeta */
+.oasis-card {
+  background-color: var(--oasis-white);
+  border: 1px solid var(--oasis-brown-light);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* OBRESCRITURA DE PRIMENG */
+/* Botones Primeng adaptados a la paleta */
+.p-button {
+  background-color: var(--oasis-green) !important;
+  border: 1px solid var(--oasis-green) !important;
+  font-family: var(--font-body);
+  color: var(--oasis-white);
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.p-button:hover {
+  background-color: var(--oasis-green-dark) !important;
+  border-color: var(--oasis-green-dark) !important;
+}
+
+.p-button.p-button-outlined {
+  background-color: transparent !important;
+  color: var(--oasis-green) !important;
+  border: 1px solid var(--oasis-green) !important;
+}
+
+.p-button.p-button-outlined:hover {
+  background-color: var(--oasis-green) !important;
+  color: var(--oasis-white) !important;
+}
+
+/* Inputs de texto adaptados */
+.p-inputtext,
+.p-dropdown,
+.p-calendar {
+  background-color: var(--oasis-white) !important;
+  border: 1px solid var(--oasis-brown-light) !important;
+  border-radius: 4px;
+  color: var(--oasis-brown);
+}
+
+.p-inputtext,
+.p-password-input {
+  color: var(--oasis-brown) !important;
+  background-color: #ffffff !important;
+}
+
+.p-password .p-icon {
+  color: var(--oasis-brown-light) !important;
+}
+
+.link-register {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.p-inputtext:focus {
+  border-color: var(--oasis-green) !important;
+  box-shadow: 0 0 0 2px rgba(106, 122, 93, 0.2) !important;
+}
+
+/* Tablas (Para que se vean como la propuesta) */
+.p-datatable .p-datatable-thead>tr>th {
+  background-color: var(--oasis-green);
+  color: var(--oasis-white);
+  font-family: var(--font-title);
+  font-weight: normal;
+  border: 1px solid var(--oasis-green-dark);
+}
+
+.p-datatable .p-datatable-tbody>tr {
+  background-color: var(--oasis-white);
+  color: var(--oasis-brown);
+}
+
+.p-datatable .p-datatable-tbody>tr:nth-child(even) {
+  background-color: var(--oasis-cream);
+}
