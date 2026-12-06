@@ -1,0 +1,39 @@
+<div class="reservations-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Mi Agenda</h1>
+    <p>Administra las citas que tienes asignadas.</p>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="reservations" [loading]="loading" responsiveLayout="scroll">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Cliente</th>
+          <th>Servicio</th>
+          <th>Fecha y Hora</th>
+          <th>Total</th>
+          <th>Estatus</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-res>
+        <tr>
+          <td>{{ res.user.name }} {{ res.user.last_name }}</td>
+          <td>{{ res.service.name }}</td>
+          <td>{{ res.date | date:'dd/MM/yyyy hh:mm a' }}</td>
+          <td>${{ res.total_price }}</td>
+          <td>
+            @if (res.status !== 'Cancelado') {
+            <p-select [options]="statusOptions" [ngModel]="res.status" optionLabel="label" optionValue="value"
+              (onChange)="onStatusChange(res, $event.value)">
+            </p-select>
+            } @else {
+            <p-tag [value]="res.status" [severity]="getSeverity(res.status)"></p-tag>
+            }
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>
+<p-toast></p-toast>
