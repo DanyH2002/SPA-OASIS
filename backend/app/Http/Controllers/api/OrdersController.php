@@ -67,16 +67,16 @@ class OrdersController extends Controller
     public function storeBar(Request $request)
     {
         $request->validate([
-            'id_users' => 'required|exists:users,id',
+            'client_email' => 'required|email|exists:users,email',
         ]);
 
-        $client = User::find($request->id_users);
+        $client = User::where('email', $request->client_email)->first();
 
-        if (!$client) {
+        if (!$client || !in_array($client->role->name, ['Cliente', 'Miembro'])) {
             return response()->json([
                 'status' => 0,
-                'message' => 'Usuario no encontrado',
-            ], 404);
+                'message' => 'El correo no pertenece a un cliente válido',
+            ], 400);
         }
 
         return $this->storeOrder($request, $client);

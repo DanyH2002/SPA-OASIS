@@ -1,0 +1,40 @@
+<div class="catalog-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Cafetería</h1>
+    @if (isBar) {
+    <p>Busca al cliente y toma su orden.</p>
+    <div style="margin-top: 1rem;">
+      <input type="email" pInputText [(ngModel)]="clientEmail" placeholder="Correo del cliente" style="width: 300px;" />
+    </div>
+    } @else {
+    <p>Selecciona tus productos y agrégalos a tu orden.</p>
+    }
+  </div>
+
+  @if (loading) {
+  <div style="text-align: center; padding: 3rem;">Cargando menú...</div>
+  } @else {
+  <div class="services-grid">
+    @for (item of menuItems; track item.id) {
+    <div class="service-card">
+      <div class="card-image">
+        <img [src]="imageBaseUrl + item.image" [alt]="item.name" />
+      </div>
+      <div class="card-content">
+        <h3>{{ item.name }}</h3>
+        <span class="price">${{ item.price }}</span>
+
+        <div class="order-actions">
+          <p-inputNumber [(ngModel)]="quantities[item.id]" [showButtons]="true" buttonLayout="horizontal" [min]="0"
+            [style]="{'width':'100px'}"></p-inputNumber>
+          <button pButton label="Agregar" icon="pi pi-cart-plus" (click)="addToOrder(item)"></button>
+        </div>
+      </div>
+    </div>
+    } @empty {
+    <div style="grid-column: 1/-1; text-align: center;">No hay productos disponibles en este momento.</div>
+    }
+  </div>
+  }
+</div>
+<p-toast></p-toast>

@@ -1,0 +1,51 @@
+<div class="main-container">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <img src="../../../../../assets/images/Spa_oasis_logo.jpg" alt="Spa Oasis" />
+      <span class="brand-text">Spa Oasis</span>
+    </div>
+
+    <div class="nav-links">
+      <!-- ENLACES PARA CLIENTES / MIEMBROS -->
+      @if (userRole === 'Cliente' || userRole === 'Miembro') {
+      <a routerLink="/home" routerLinkActive="active">Inicio</a>
+      <a routerLink="/reservations" routerLinkActive="active">Reservar</a>
+      <a routerLink="/menu" routerLinkActive="active">Cafetería</a>
+      <a routerLink="/my-reservations" routerLinkActive="active">Mis Reservas</a>
+      <a routerLink="/my-orders" routerLinkActive="active">Mis Pedidos</a>
+      }
+
+      <!-- ENLACES PARA ADMIN -->
+      @if (userRole === 'Admin') {
+      <a routerLink="/admin/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/admin/staff" routerLinkActive="active">Equipo</a>
+      <a routerLink="/admin/menu" routerLinkActive="active">Menú</a>
+      <a routerLink="/admin/services" routerLinkActive="active">Servicios</a>
+      <a routerLink="/admin/inventory" routerLinkActive="active">Inventario</a>
+      <a routerLink="/admin/maintenance" routerLinkActive="active">Mantenimiento</a>
+      }
+
+      <!-- ENLACES PARA TERAPEUTA -->
+      @if (userRole === 'Terapeuta') {
+      <a routerLink="/therapist/agenda" routerLinkActive="active">Mi Agenda</a>
+      <a routerLink="/reservations" routerLinkActive="active">Reservar</a>
+      }
+
+      <!-- ENLACES PARA BARRA -->
+      @if (userRole === 'Barra') {
+      <a routerLink="/bar/orders" routerLinkActive="active">Órdenes</a>
+      <a routerLink="/menu" routerLinkActive="active">Cafetería</a>
+      }
+    </div>
+
+    <div class="nav-actions">
+      <span class="user-name">Hola, {{ userName }}</span>
+      <button pButton label="Cerrar sesión" class="btn-logout" (click)="logout()"></button>
+    </div>
+  </nav>
+
+  <!-- Aquí se carga el contenido de cada página -->
+  <main class="content-area">
+    <router-outlet></router-outlet>
+  </main>
+</div>

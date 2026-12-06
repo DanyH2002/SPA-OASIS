@@ -1,0 +1,40 @@
+<div class="reservations-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Órdenes de Barra</h1>
+    <p>Administra los pedidos de la cafetería.</p>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="orders" [loading]="loading" responsiveLayout="scroll" styleClass="p-datatable-striped">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Cliente</th>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Total</th>
+          <th>Estatus</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-order>
+        <tr>
+          <td>{{ order.user?.name }} {{ order.user?.last_name }}</td>
+          <td>{{ order.menu?.name }}</td>
+          <td>{{ order.quantity }}</td>
+          <td>${{ order.total_price }}</td>
+          <!-- Cambiar el status -->
+          <td>
+            @if (order.status !== 'Cancelada' && order.status !== 'Entregada') {
+            <p-select [options]="statusOptions" [ngModel]="order.status" optionLabel="label" optionValue="value"
+              (onChange)="onStatusChange(order, $event.value)" styleClass="status-select">
+            </p-select>
+            } @else {
+            <p-tag [value]="order.status" [severity]="getSeverity(order.status)"></p-tag>
+            }
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>
+<p-toast></p-toast>

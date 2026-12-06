@@ -1,0 +1,34 @@
+<div class="catalog-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Nuestros Servicios</h1>
+    <p>Selecciona el tratamiento que deseas agendar.</p>
+  </div>
+
+  @if (loading) {
+  <div class="loading-state">Cargando servicios...</div>
+  } @else {
+  <div class="services-grid">
+    @for (service of services; track service.id) {
+    <div class="service-card">
+      <!-- Imagen del servicio -->
+      <div class="card-image">
+        <img [src]="imageBaseUrl + service.image" [alt]="service.name" />
+      </div>
+
+      <!-- Contenido -->
+      <div class="card-content">
+        <h3>{{ service.name }}</h3>
+        <p class="description">{{ service.description }}</p>
+
+        <div class="card-footer">
+          <span class="price">${{ service.price }}</span>
+          <button pButton label="Reservar" (click)="onSelectService(service)" class="btn-reserve"></button>
+        </div>
+      </div>
+    </div>
+    } @empty {
+    <div class="empty-state">No hay servicios disponibles por el momento.</div>
+    }
+  </div>
+  }
+</div>

@@ -144,13 +144,13 @@ class ReservationsController extends Controller
     public function storeTherapist(Request $request)
     {
         $request->validate([
-            'id_users' => 'required|exists:users,id',
+            'client_email' => 'required|email|exists:users,email',
             'id_services' => 'required|exists:services,id',
             'date' => 'required|date|after:now',
         ]);
 
         // Verificar que el cliente exista
-        $client = User::with('role')->find($request->id_users);
+        $client = User::with('role')->where('email', $request->client_email)->first();
         if (!$client || !in_array($client->role->name, ['Cliente', 'Miembro'])) {
             return response()->json([
                 'status' => 0,

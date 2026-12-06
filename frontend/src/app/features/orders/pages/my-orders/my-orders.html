@@ -1,0 +1,49 @@
+<div class="reservations-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Mis Pedidos</h1>
+    <p>Historial de tus compras en la cafetería.</p>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="orders" [loading]="loading" responsiveLayout="scroll" styleClass="p-datatable-striped">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Total</th>
+          <th>Fecha</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-order>
+        <tr>
+          <td>
+            <div class="service-cell">
+              <img [src]="'http://localhost:8080/storage/' + order.menu.image" alt="img" class="table-img" />
+              <span>{{ order.menu.name }}</span>
+            </div>
+          </td>
+          <td>{{ order.quantity }}</td>
+          <td>${{ order.total_price }}</td>
+          <td>{{ order.order_date | date:'dd/MM/yyyy' }}</td>
+          <td><p-tag [value]="order.status" [severity]="getSeverity(order.status)"></p-tag></td>
+          <td>
+            @if (order.status === 'Pendiente') {
+            <button pButton icon="pi pi-times" label="Cancelar" class="p-button-danger p-button-text p-button-sm"
+              (click)="confirmCancel(order)"></button>
+            }
+          </td>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="6" class="text-center">No tienes pedidos aún.</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>
+<p-confirmDialog></p-confirmDialog>
+<p-toast></p-toast>
