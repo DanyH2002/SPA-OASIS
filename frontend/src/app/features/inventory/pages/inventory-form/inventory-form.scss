@@ -1,0 +1,70 @@
+.create-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.booking-card {
+  background-color: var(--oasis-white);
+  padding: 2.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--oasis-sand);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  .oasis-title {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    label {
+      font-family: var(--font-title);
+      color: var(--oasis-brown);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    /* Hacemos que los inputs ocupen el 100% del ancho */
+    input,
+    p-datepicker,
+    ::ng-deep .p-datepicker {
+      width: 100% !important;
+    }
+
+    ::ng-deep .p-inputtext {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--oasis-brown-light);
+      border-radius: 4px;
+    }
+
+    /* Estilo para el botón de subir archivo */
+    ::ng-deep .p-fileupload-choose {
+      background-color: var(--oasis-sand) !important;
+      color: var(--oasis-brown) !important;
+      border: 1px solid var(--oasis-brown-light) !important;
+      width: 100%;
+      justify-content: center;
+
+      &:hover {
+        background-color: var(--oasis-cream) !important;
+      }
+    }
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--oasis-sand);
+  }
+}

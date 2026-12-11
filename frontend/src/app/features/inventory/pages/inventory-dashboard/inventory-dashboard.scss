@@ -1,0 +1,50 @@
+.catalog-container {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.header-section {
+  margin-bottom: 3rem;
+}
+
+.cards-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.inventory-card {
+  flex: 1;
+  background-color: var(--oasis-white);
+  border: 1px solid var(--oasis-sand);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-decoration: none;
+  color: var(--oasis-brown);
+  transition: transform 0.3s, box-shadow 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  h2 {
+    color: var(--oasis-green);
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--oasis-brown-light);
+    font-size: 0.9rem;
+  }
+
+  &.spa-card:hover {
+    border-color: var(--oasis-green);
+  }
+
+  &.cafe-card:hover {
+    border-color: var(--oasis-brown);
+  }
+}

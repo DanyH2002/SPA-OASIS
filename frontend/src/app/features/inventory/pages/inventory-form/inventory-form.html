@@ -1,0 +1,39 @@
+<div class="create-container">
+  <div class="booking-card">
+    <h1 class="oasis-title">{{ itemId ? 'Editar Producto' : 'Nuevo Producto' }} - {{ type | uppercase }}</h1>
+
+    <div class="form-group">
+      <label>Nombre del producto</label>
+      <input type="text" pInputText [(ngModel)]="name" placeholder="Ej. Aceite de coco" />
+    </div>
+
+    <div style="display: flex; gap: 1rem;">
+      <div class="form-group" style="flex: 1;">
+        <label>Cantidad existente</label>
+        <p-inputNumber [(ngModel)]="quantity" [min]="0"></p-inputNumber>
+      </div>
+
+      <div class="form-group" style="flex: 1;">
+        <label>Cantidad mínima</label>
+        <p-inputNumber [(ngModel)]="minimun_quantity" [min]="0"></p-inputNumber>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Precio Unitario</label>
+      <p-inputNumber [(ngModel)]="unit_price" mode="currency" currency="MXN" locale="es-MX"></p-inputNumber>
+    </div>
+
+    <div class="form-group">
+      <label>Fecha de compra</label>
+      <p-datepicker [(ngModel)]="purchase_date" dateFormat="dd/mm/yy" [showIcon]="true"
+        styleClass="w-full"></p-datepicker>
+    </div>
+
+    <div class="actions">
+      <button pButton label="Cancelar" class="p-button-outlined" [routerLink]="['/admin/inventory', type]"></button>
+      <button pButton [label]="itemId ? 'Actualizar' : 'Guardar'" (click)="onSubmit()" [loading]="loading"></button>
+    </div>
+  </div>
+</div>
+<p-toast></p-toast>

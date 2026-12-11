@@ -1,0 +1,56 @@
+<div class="create-container">
+  <div class="booking-card">
+    <h1 class="oasis-title">Nuevo Miembro del Equipo</h1>
+
+    <div class="form-group">
+      <label>Nombre Completo</label>
+      <div style="display: flex; gap: 1rem;">
+        <input type="text" pInputText [(ngModel)]="user.name" placeholder="Nombre(s)" />
+        <input type="text" pInputText [(ngModel)]="user.last_name" placeholder="Apellido Paterno" />
+        <input type="text" pInputText [(ngModel)]="user.second_last_name" placeholder="Apellido Materno" />
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 1rem;">
+      <div class="form-group" style="flex: 1;">
+        <label>Correo</label>
+        <input type="email" pInputText [(ngModel)]="user.email" placeholder="correo@ejemplo.com" />
+      </div>
+      <div class="form-group" style="flex: 1;">
+        <label>Contraseña</label>
+        <p-password [(ngModel)]="user.password" [feedback]="false" placeholder="••••••••"></p-password>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 1rem;">
+      <div class="form-group" style="flex: 1;">
+        <label>Teléfono</label>
+        <input type="text" pInputText [(ngModel)]="user.phone" />
+      </div>
+      <div class="form-group" style="flex: 1;">
+        <label>Fecha de Nacimiento</label>
+        <p-datepicker [(ngModel)]="user.birth_date" dateFormat="dd/mm/yy"></p-datepicker>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 1rem;">
+      <div class="form-group" style="flex: 1;">
+        <label>Género</label>
+        <p-select [options]="[{label: 'Femenino', value: 'Femenino'}, {label: 'Masculino', value: 'Masculino'}]"
+          [(ngModel)]="user.gender" optionLabel="label" optionValue="value"></p-select>
+      </div>
+
+      <div class="form-group" style="flex: 1; flex-direction: row; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+        <label>¿Es de Barra?</label>
+        <p-toggleSwitch [(ngModel)]="user.is_bar"></p-toggleSwitch>
+        <span style="font-size: 0.8rem; color: var(--oasis-brown-light);">(Desactivado = Terapeuta)</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button pButton label="Cancelar" class="p-button-outlined" routerLink="/admin/staff"></button>
+      <button pButton label="Crear Usuario" (click)="onSubmit()" [loading]="loading"></button>
+    </div>
+  </div>
+</div>
+<p-toast></p-toast>

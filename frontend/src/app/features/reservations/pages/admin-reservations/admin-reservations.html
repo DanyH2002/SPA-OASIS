@@ -1,0 +1,37 @@
+<div class="reservations-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Todas las Reservas</h1>
+    <p>Historial de reservas del spa.</p>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="reservations" [loading]="loading" responsiveLayout="scroll">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Cliente</th>
+          <th>Terapeuta</th>
+          <th>Servicio</th>
+          <th>Fecha y Hora</th>
+          <th>Total</th>
+          <th>Estatus</th>
+          <th>Cancelada Por</th>
+
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-res>
+        <tr>
+          <td>{{ res.user?.name }} {{ res.user?.last_name }}</td>
+          <td>{{ res.therapist?.name }} {{ res.therapist?.last_name }}</td>
+          <td>{{ res.service?.name }}</td>
+          <td>{{ res.date | date:'dd/MM/yyyy hh:mm a' }}</td>
+          <td>${{ res.total_price }}</td>
+          <td>
+            <p-tag [value]="res.status" [severity]="getSeverity(res.status)"></p-tag>
+          </td>
+          <td>{{res.cancelled_by?.name}} {{res.cancelled_by?.last_name}}</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>

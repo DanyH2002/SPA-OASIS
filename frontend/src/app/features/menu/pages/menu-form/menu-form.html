@@ -1,0 +1,30 @@
+<div class="create-container">
+  <div class="booking-card">
+    <h1 class="oasis-title">{{ menuId ? 'Editar Producto' : 'Nuevo Producto' }}</h1>
+
+    <div class="form-group">
+      <label>Nombre del producto</label>
+      <input type="text" pInputText [(ngModel)]="name" placeholder="Ej. Café Americano" />
+    </div>
+
+    <div class="form-group">
+      <label>Precio</label>
+      <p-inputNumber [(ngModel)]="price" mode="currency" currency="MXN" locale="es-MX"></p-inputNumber>
+    </div>
+
+    <div class="form-group">
+      <label>Imagen</label>
+      @if (imagePreview) {
+      <img [src]="imagePreview" alt="Vista previa" class="preview-img" />
+      }
+      <p-fileUpload mode="basic" chooseLabel="Seleccionar Imagen" accept="image/*" (onSelect)="onFileSelected($event)"
+        [auto]="true"></p-fileUpload>
+    </div>
+
+    <div class="actions">
+      <button pButton label="Cancelar" class="p-button-outlined" (click)="cancelar()"></button>
+      <button pButton [label]="menuId ? 'Actualizar' : 'Guardar'" (click)="onSubmit()" [loading]="loading"></button>
+    </div>
+  </div>
+</div>
+<p-toast></p-toast>

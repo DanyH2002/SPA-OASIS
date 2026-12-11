@@ -1,0 +1,32 @@
+.reservations-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header-section {
+  margin-bottom: 2rem;
+}
+
+.table-card {
+  background-color: var(--oasis-white);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid var(--oasis-sand);
+}
+
+.table-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+::ng-deep .p-datatable .p-datatable-thead>tr>th {
+  background-color: var(--oasis-cream) !important;
+  color: var(--oasis-brown) !important;
+}
+
+::ng-deep .p-datatable .p-datatable-tbody>tr>td {
+  border-bottom: 1px solid var(--oasis-sand) !important;
+}

@@ -1,0 +1,95 @@
+<div class="dashboard-container">
+  <div class="header-section">
+    <h1 class="oasis-title">Resumen General</h1>
+    <p>Bienvenido al panel de administración de Oasis.</p>
+  </div>
+
+  <!-- SECCIÓN DE CARDS -->
+  <div class="cards-grid">
+    <!-- Staff -->
+    <div class="stat-card">
+      <div class="icon-wrapper"><i class="pi pi-users"></i></div>
+      <div class="stat-content">
+        <span class="stat-label">Terapeutas</span>
+        <span class="stat-value">{{ staffTotals.therapists }}</span>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="icon-wrapper"><i class="pi pi-briefcase"></i></div>
+      <div class="stat-content">
+        <span class="stat-label">Personal de Barra</span>
+        <span class="stat-value">{{ staffTotals.bar }}</span>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="icon-wrapper"><i class="pi pi-user"></i></div>
+      <div class="stat-content">
+        <span class="stat-label">Clientes/Miembros</span>
+        <span class="stat-value">{{ staffTotals.clients }}</span>
+      </div>
+    </div>
+
+    <!-- Mantenimiento -->
+    <div class="stat-card">
+      <div class="icon-wrapper"><i class="pi pi-file-pdf"></i></div>
+      <div class="stat-content">
+        <span class="stat-label">Mantenimientos (Mes)</span>
+        <span class="stat-value">
+          {{ maintenanceTotals.this_month }}
+          <small style="font-size: 0.9rem; color: var(--oasis-brown-light); font-weight: normal;">de {{
+            maintenanceTotals.total }}</small>
+        </span>
+      </div>
+    </div>
+  </div> <!-- AQUÍ SE CIERRA LA CUADRÍCULA DE LAS TARJETAS -->
+
+  <!-- SECCIÓN DE INVENTARIO -->
+  <div class="inventory-grid">
+    <div class="inventory-card spa">
+      <h3><i class="pi pi-sparkles"></i> Inventario SPA</h3>
+      <div class="inventory-details">
+        <div><span>Productos:</span> <strong>{{ inventoryTotals.spa.total_items }}</strong></div>
+        <div><span>Unidades:</span> <strong>{{ inventoryTotals.spa.total_units }}</strong></div>
+        <div><span>Valor:</span> <strong>{{ inventoryTotals.spa.total_value | currency:'MXN' }}</strong></div>
+      </div>
+    </div>
+
+    <div class="inventory-card cafe">
+      <h3><i class="pi pi-coffee"></i> Inventario Café</h3>
+      <div class="inventory-details">
+        <div><span>Productos:</span> <strong>{{ inventoryTotals.cafe.total_items }}</strong></div>
+        <div><span>Unidades:</span> <strong>{{ inventoryTotals.cafe.total_units }}</strong></div>
+        <div><span>Valor:</span> <strong>{{ inventoryTotals.cafe.total_value | currency:'MXN' }}</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECCIÓN DE GRÁFICAS -->
+  <div class="charts-grid">
+    <!-- Crecimiento de Clientes -->
+    <div class="chart-card full-width">
+      <h3>Crecimiento de Clientes por Mes</h3>
+      @if (clientsChartData) {
+      <p-chart type="bar" [data]="clientsChartData" [options]="clientsChartOptions" height="300px"></p-chart>
+      }
+    </div>
+
+    <!-- Top Servicios -->
+    <div class="chart-card">
+      <h3>Top 3 Servicios</h3>
+      @if (topServicesChartData) {
+      <p-chart type="doughnut" [data]="topServicesChartData" height="250px"></p-chart>
+      }
+    </div>
+
+    <!-- Top Menú -->
+    <div class="chart-card">
+      <h3>Top 5 Productos del Menú</h3>
+      @if (topMenuChartData) {
+      <p-chart type="bar" [data]="topMenuChartData" [options]="chartOptions" height="250px"></p-chart>
+      }
+    </div>
+  </div>
+</div>

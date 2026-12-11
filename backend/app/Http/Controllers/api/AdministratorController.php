@@ -54,12 +54,19 @@ class AdministratorController extends Controller
             ->where('active', true)
             ->count();
 
+        $clients = User::whereHas('role', function ($q) {
+            $q->whereIn('name', ['Cliente', 'Miembro']);
+        })
+            ->where('active', true)
+            ->count();
         return response()->json([
             'status' => 1,
             'message' => 'Totales de staff obtenidos',
             'data' => [
                 'therapists' => $therapists,
-                'bar' => $bar            ],
+                'bar' => $bar,
+                'clients' => $clients
+            ],
         ], 200);
     }
 

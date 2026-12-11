@@ -1,0 +1,40 @@
+<div class="reservations-container">
+  <div class="header-section" style="display: flex; justify-content: space-between; align-items: center;">
+    <div>
+      <h1 class="oasis-title">Nuestro Equipo</h1>
+      <p>Administra a los terapeutas y personal de barra.</p>
+    </div>
+    <button pButton label="Nuevo Personal" icon="pi pi-plus" routerLink="/admin/staff/create"></button>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="users" [loading]="loading" responsiveLayout="scroll">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Puesto</th>
+          <th>Estatus</th>
+          <th>Acciones</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-user>
+        <tr>
+          <td>{{ user.name }} {{ user.last_name }}</td>
+          <td>{{ user.email }}</td>
+          <td><p-tag [value]="user.role.name" severity="info"></p-tag></td>
+          <td>
+            <p-tag [value]="user.active ? 'Activo' : 'Inactivo'"
+              [severity]="user.active ? 'success' : 'danger'"></p-tag>
+          </td>
+          <td>
+            <button pButton icon="pi pi-user-minus" class="p-button-text p-button-rounded p-button-danger"
+              [disabled]="!user.active" (click)="disable(user)" pTooltip="Desactivar"></button>
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>
+<p-toast></p-toast>

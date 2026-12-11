@@ -78,11 +78,10 @@ export const routes: Routes = [
       {
         path: 'therapist/reservations/create',
         canActivate: [RoleGuard],
-        data: { roles: ['Terapeuta'], isTherapist: true }, // <-- Le pasamos un flag
+        data: { roles: ['Terapeuta'], isTherapist: true },
         loadComponent: () => import('./features/reservations/pages/reservation-create/reservation-create').then(m => m.ReservationCreate)
       },
       {
-        // REUTILIZAMOS el componente de crear reserva para editar (pasando el ID)
         path: 'therapist/reservations/edit/:id',
         canActivate: [RoleGuard],
         data: { roles: ['Terapeuta'], isTherapist: true },
@@ -154,6 +153,24 @@ export const routes: Routes = [
         data: { roles: ['Admin'] },
         loadComponent: () => import('./features/services/pages/services-list/services-list').then(m => m.ServicesList)
       },
+      {
+        path: 'admin/services',
+        canActivate: [RoleGuard],
+        data: { roles: ['Admin'] },
+        loadComponent: () => import('./features/services/pages/services-list/services-list').then(m => m.ServicesList)
+      },
+      {
+        path: 'admin/services/create',
+        canActivate: [RoleGuard],
+        data: { roles: ['Admin'] },
+        loadComponent: () => import('./features/services/pages/service-form/service-form').then(m => m.ServiceForm)
+      },
+      {
+        path: 'admin/services/edit/:id',
+        canActivate: [RoleGuard],
+        data: { roles: ['Admin'] },
+        loadComponent: () => import('./features/services/pages/service-form/service-form').then(m => m.ServiceForm)
+      },
       // Reservaciones Admin
       {
         path: 'admin/reservations',
@@ -167,6 +184,18 @@ export const routes: Routes = [
         canActivate: [RoleGuard],
         data: { roles: ['Admin'] },
         loadComponent: () => import('./features/inventory/pages/inventory-dashboard/inventory-dashboard').then(m => m.InventoryDashboard)
+      },
+      {
+        path: 'admin/inventory/spa',
+        canActivate: [RoleGuard],
+        data: { roles: ['Admin'] },
+        loadComponent: () => import('./features/inventory/pages/inventory-spa/inventory-spa').then(m => m.InventorySpa)
+      },
+      {
+        path: 'admin/inventory/cafe',
+        canActivate: [RoleGuard],
+        data: { roles: ['Admin'] },
+        loadComponent: () => import('./features/inventory/pages/inventory-cafe/inventory-cafe').then(m => m.InventoryCafe)
       },
       {
         path: 'admin/inventory/:type/create',

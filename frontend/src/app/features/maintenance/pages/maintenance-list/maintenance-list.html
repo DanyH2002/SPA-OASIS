@@ -1,0 +1,41 @@
+<div class="reservations-container">
+  <div class="header-section" style="display: flex; justify-content: space-between; align-items: center;">
+    <div>
+      <h1 class="oasis-title">Registros de Inventario</h1>
+      <p>Historial de archivos de mantenimiento.</p>
+    </div>
+    <button pButton label="Subir Archivo" icon="pi pi-plus" routerLink="/admin/maintenance/create"></button>
+  </div>
+
+  <div class="table-card">
+    <p-table [value]="records" [loading]="loading" responsiveLayout="scroll">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Fecha</th>
+          <th>Descripción</th>
+          <th>Acciones</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-record>
+        <tr>
+          <td>{{ record.date | date:'dd/MM/yyyy' }}</td>
+          <td>{{ record.description }}</td>
+          <td>
+            <button pButton icon="pi pi-eye" class="p-button-text p-button-rounded p-button-info"
+              (click)="viewFile(record.id)" pTooltip="Ver archivo"></button>
+            <button pButton icon="pi pi-download" class="p-button-text p-button-rounded p-button-success"
+              (click)="downloadFile(record.id, record.description)" pTooltip="Descargar"></button>
+          </td>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="3" class="text-center">No hay archivos registrados.</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+</div>
+<p-toast></p-toast>

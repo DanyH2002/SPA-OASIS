@@ -62,6 +62,7 @@ Route::middleware('auth:sanctum')->group(function () {
             // Usuarios (crear terapeutas/barra)
             Route::post('/users', [UsersController::class, 'registerFromAdmin']);
             Route::put('/users/{id}/disable', [UsersController::class, 'disableUser']);
+            Route::get('/users', [UsersController::class, 'getUsersAdmin']);
 
             // Menú (CRUD admin)
             Route::get('/menu', [MenuController::class, 'getMenuAdmin']);

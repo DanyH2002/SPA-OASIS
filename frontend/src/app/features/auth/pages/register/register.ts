@@ -7,6 +7,7 @@ import { AuthService } from '../../../../core/auth/services/auth';
 import { InputTextModule } from 'primeng/inputtext';
 import { PasswordModule } from 'primeng/password';
 import { ButtonModule } from 'primeng/button';
+import { KeyObject } from 'crypto';
 
 @Component({
   selector: 'app-register',
@@ -31,7 +32,7 @@ export class Register {
     password: '',
     phone: '',
     birth_date: '',
-    gender:'',
+    gender: '',
     is_member: false
   };
 
@@ -51,6 +52,7 @@ export class Register {
   }
 
   onSubmit() {
+    console.log("Datos del formulario", this.user);
     if (!this.user.name || !this.user.email || !this.user.password) {
       this.errorMessage = 'Por favor, llena los campos obligatorios.';
       return;
@@ -68,9 +70,9 @@ export class Register {
     formData.append('birth_date', this.user.birth_date);
     formData.append('gender', this.user.gender);
     formData.append('is_member', this.user.is_member ? "1" : "0");
-
     if (this.selectedFile) {
       formData.append('profile_picture', this.selectedFile);
+      console.log("Data enviada:", formData);
     }
 
     this.authService.register(formData).subscribe({

@@ -297,6 +297,22 @@ class UsersController extends Controller
         ], 200);
     }
 
+    // Obtener todos los usuarios (solo para admin)
+    public function getUsersAdmin()
+    {
+        $users = User::with('role')
+            ->whereHas('role', function ($q) {
+                $q->whereIn('name', ['Terapeuta', 'Barra']);
+            })
+            ->orderBy('id', 'desc')
+            ->get();
+        return response()->json([
+            'status' => 1,
+            'message' => 'Usuarios obtenidos con éxito',
+            'usuarios' => $users,
+        ], 200);
+    }
+
     //* Obtener los emails de los usuarios
     private function getEmailsToNotify($id_users)
     {
